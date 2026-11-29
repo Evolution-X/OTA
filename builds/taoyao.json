@@ -5,12 +5,12 @@
       "currently_maintained": true,
       "oem": "Xiaomi",
       "device": "12 Lite",
-      "filename": "EvolutionX-17.0-20261112-taoyao-12.4-Official.zip",
-      "download": "https://cdn.evolution-x.org/taoyao/17/EvolutionX-17.0-20261112-taoyao-12.4-Official.zip/download",
-      "timestamp": 1794441424,
-      "md5": "2bb2b36708d47f24b903f231f72a420a",
-      "sha256": "b6f7db89b6267799534de65f4b6cecfb61410ecaea67d341124d5869c2200d5b",
-      "size": 3629427987,
+      "filename": "EvolutionX-17.0-20261129-taoyao-12.4-Official.zip",
+      "download": "https://cdn.evolution-x.org/taoyao/17/EvolutionX-17.0-20261129-taoyao-12.4-Official.zip/download",
+      "timestamp": 1795921228,
+      "md5": "d1f57a6f8aec38b3ea39651b6aafe6ce",
+      "sha256": "99bd4493a93d4555482ce1dbcda0a94550c99737e07d41a48c4217741345db2b",
+      "size": 3419028112,
       "version": "12.4",
       "buildtype": "user",
       "forum": "https://xdaforums.com/f/xiaomi-12-lite.13012/",
@@ -18,9 +18,9 @@
       "paypal": "paypal.me/ammarbahtiarasli",
       "github": "ammarbahtiarasli",
       "initial_installation_images": [
-        "boot.img",
-        "vendor_boot.img",
-        "dtbo.img"
+        "boot",
+        "vendor_boot",
+        "dtbo"
       ],
       "extra_images": []
     }
