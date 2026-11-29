@@ -4,14 +4,15 @@ Notes:
 ==============================
 - LineageOS-based source. Signed build.
 
-Known Bugs:
+Known bugs:
 ==============================
-- None as of now
+- You tell me
 
 Device changes:
 ==============================
-- Update to Evolution X 12.4
+https://github.com/Evolution-X-Devices/device_google_tangorpro/tree/b823846ce3378555a6684d67bd577634c398c515
+https://github.com/Evolution-X-Devices/device_google_gs201/tree/cd56ca107e3683e25d3ebbd9874fa39c436a2e38
 
 Notable ROM changes:
 ==============================
-https://github.com/Evolution-X/changelog/tree/cnb/changelogs
+https://github.com/Evolution-X/changelog/blob/cnb/changelogs/2026-11-28.txt
