@@ -5,12 +5,12 @@
       "currently_maintained": true,
       "oem": "Samsung",
       "device": "Galaxy A52s 5G",
-      "filename": "EvolutionX-17.0-20261117-a52sxq-12.4-Official.zip",
-      "download": "https://cdn.evolution-x.org/a52sxq/17/EvolutionX-17.0-20261117-a52sxq-12.4-Official.zip/download",
-      "timestamp": 1794938548,
-      "md5": "90ebdb2d9f28959c655b11ce2bc7cbaa",
-      "sha256": "afbfc92d5b8f6cc12a6a361ed37150547d0364794e19e19659bc03386f0f8d4c",
-      "size": 2715500938,
+      "filename": "EvolutionX-17.0-20261129-a52sxq-12.4-Official.zip",
+      "download": "https://cdn.evolution-x.org/a52sxq/17/EvolutionX-17.0-20261129-a52sxq-12.4-Official.zip/download",
+      "timestamp": 1795956511,
+      "md5": "0f11c4b9a5e65c9d9f7fd0de76163d72",
+      "sha256": "3167812d6e4451d4d89ad558434707198d5f6460e483f999757f82a08d28980a",
+      "size": 2416184358,
       "version": "12.4",
       "buildtype": "userdebug",
       "forum": "https://xdaforums.com/t/rom-16-0-official-evolution-x-11-for-galaxy-a52s-5g.4755230/",
@@ -18,6 +18,7 @@
       "paypal": "",
       "github": "anhdat1024",
       "initial_installation_images": [
+        "boot",
         "recovery"
       ],
       "extra_images": []

@@ -10,7 +10,28 @@ Known Bugs:
 
 Device changes:
 ==============================
-- Update to Evolution X 12.4
+- a52sxq: Decommonize physical_power_button_center_screen_location_y
+- ​a52sxq: Adjust status bar and qs panel alignments
+- ​a52sxq: overlay: Set default hotspot SSID prefix
+​- a52sxq: overlay: Beautify RROs
+​- a52sxq: Convert overlays to RRO
+- ​sm7325-common: Run sort-blobs-list.py --dir-first
+​- sm7325-common: Decommonize bdwlan blobs
+​- sm7325-common: Update rootdir from CodeLinaro
+​- sm7325-common: Pull everything from A736BXXSCGZH1
+​- sm7325-common: add missing hashes and fix warnings
+​- Revert "sm7325-common: Setup SoundBooster"
+​- sm7325-common: overlay: Convert config_screenBrightnessDoze to float
+- ​sm7325-common: overlay: Launcher3: Remove deprecated max_depth_blur_radius
+​- sm7325-common: remove multiuser overlays
+​- sm7325-common: remove unused config_speed_up_audio_on_mt_calls
+​- sm7325-common: overlay: Beautify RROs
+​- sm7325-common: Convert overlays to RRO
+​- sm7325-common: fixup "Move some properties to product.prop"
+​- sm7325-common: turn on config_lidControlsSleep
+​- sm7325-common: Set default pin amount for home app
+- ​sm7325-common: Decommonize physical_power_button_center_screen_location_y
+​- sm7325-common: Decommonize default hotspot ssid
 
 Notable ROM changes
 ==============================
