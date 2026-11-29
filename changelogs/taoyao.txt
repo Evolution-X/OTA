@@ -7,10 +7,12 @@ Notes:
 
 Known Bugs:
 ==============================
+- find yourself and report with log
 
 Device changes:
 ==============================
 - Update to Evolution X 12.4
+- Improvement stability
 
 Notable ROM changes
 ==============================
