@@ -3,22 +3,14 @@ This is Android 17 with November 2026 security patches
 Notes:
 ==============================
 - LineageOS-based source. Signed build.
-- Clean flash mandatory when your build is from Evolution X 12.1 or lower
+- Clean flash mandatory when your build is from Evolution X 12.2 or lower
 
 Known Bugs:
 ==============================
-- Always On Display issue, reboot to fix if triggered. 
 
 Device changes:
 ==============================
-- Update to Evolution X 12.4
-- Angelo based device sources
-- Using YogratBuilds brand new Glossy kernel
-- Optimized for day to day use
-- Blur enabled
-- Fix some graphical issues
-- Upgrade to Android 17
-- Deep Sleep fixed
+- Fixed AOD flickering and killing the display. [HIGH RISK ISSUE RESOLVED]
 
 Notable ROM changes
 ==============================
