@@ -1,0 +1,24 @@
+{
+  "response": [
+    {
+      "maintainer": "Luuxis",
+      "currently_maintained": false,
+      "oem": "motorola",
+      "device": "rtwo",
+      "filename": "EvolutionX-17.0-20261130-rtwo-12.4-Official.zip",
+      "download": "https://cdn.evolution-x.org/rtwo/17/EvolutionX-17.0-20261130-rtwo-12.4-Official.zip/download",
+      "timestamp": 1796041125,
+      "md5": "9f8445d618b0f27bd3833339c124d6c6",
+      "sha256": "0ba36736e9f16cf861172b33c95ff029bf89c9ec1ab969fa215ae9af52d70b9d",
+      "size": 3411554255,
+      "version": "12.4",
+      "buildtype": "user",
+      "forum": "https://xdaforums.com/t/rom-unofficial-evolution-x-12-1-android-17-for-the-motorola-edge-40-pro-x40-edge-2023-rtwo.4682047/",
+      "firmware": "",
+      "paypal": "https://paypal.me/luuxis82",
+      "github": "luuxis",
+      "initial_installation_images": [],
+      "extra_images": []
+    }
+  ]
+}
