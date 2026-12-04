@@ -1,28 +1,27 @@
-This is Android 16 with August 2026 security patches
+This is Android 16 with October 2026 security patches
 
 Notes:
 ==============================
 - LineageOS-based source. Signed build.
 - Clean flash mandatory when your build is from Evolution X 8 or lower
 - Firmware based on EZA1
-- First installation requires Android 15 version with an unlocked bootloader
-- If you have issues with VoLTE / VoWiFi, you can disable it via toggle in settings
+- First installation requires an Android 15 version of the stock OS
 
 Known Bugs:
 ==============================
-- HDMI output over USB-C
-- Echo on IMS calls when using loudspeaker
-- Recording IMS calls
+You tell me
 
 Device changes:
 ==============================
-- Update to Evolution X 11.10
-- New ImsStack (thanks to krazey)
-- Switch to displayconfig (thanks to josip-k)
-- eSIM support (thanks to josip-k)
-- Korean models (SM-S91xN) support
-- Update Dolby
-- Hotfix: Switch to EuiccGoogle, fixes eSIM registation
+- Update to Evolution X 11.12
+- Upstream kernel to 5.15.223
+- LE Audio support
+- IMS call echo fixed
+- SMSC handling fixed
+- Switch to Display P3 display mode
+- S Pen Bluetooth support
+- Rebased on LineageOS official device sources
+- Several stability improvements and fixes
 
 Notable ROM changes
 ==============================
