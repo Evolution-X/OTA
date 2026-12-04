@@ -1,0 +1,27 @@
+{
+  "response": [
+    {
+      "maintainer": "cola2261",
+      "currently_maintained": true,
+      "oem": "Samsung",
+      "device": "Galaxy S23 Ultra",
+      "filename": "EvolutionX-17.0-20261202-dm3q-12.4-Official.zip",
+      "download": "https://cdn.evolution-x.org/dm3q/17/EvolutionX-17.0-20261202-dm3q-12.4-Official.zip/download",
+      "timestamp": 1796199409,
+      "md5": "92669ecafbb5f3478aefc78702d23c44",
+      "sha256": "15132af91c8328e3bb4b5c823574c38f4ddf1874d3ecc1e2ef8dc7c44aad66c0",
+      "size": 3595834131,
+      "version": "12.4",
+      "buildtype": "user",
+      "forum": "https://xdaforums.com/t/rom-official-evolution-x-for-galaxy-s23-ultra.4782989/",
+      "firmware": "",
+      "paypal": "https://paypal.me/hanaproject22",
+      "github": "cola2261",
+      "initial_installation_images": [
+        "recovery",
+        "vbmeta"
+      ],
+      "extra_images": []
+    }
+  ]
+}
