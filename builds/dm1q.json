@@ -1,0 +1,27 @@
+{
+  "response": [
+    {
+      "maintainer": "cola2261",
+      "currently_maintained": true,
+      "oem": "Samsung",
+      "device": "Galaxy S23",
+      "filename": "EvolutionX-17.0-20261202-dm1q-12.4-Official.zip",
+      "download": "https://cdn.evolution-x.org/dm1q/17/EvolutionX-17.0-20261202-dm1q-12.4-Official.zip/download",
+      "timestamp": 1796182458,
+      "md5": "4a3d14ed1792e77698bd0d4b1ce28763",
+      "sha256": "2f6fe034560c1eed3a7d32c9db0ada0f1fa517029f94b26da397936a20dc99fb",
+      "size": 3582506705,
+      "version": "12.4",
+      "buildtype": "user",
+      "forum": "https://xdaforums.com/t/rom-official-evolution-x-for-galaxy-s23.4782987/",
+      "firmware": "",
+      "paypal": "https://paypal.me/hanaproject22",
+      "github": "cola2261",
+      "initial_installation_images": [
+        "recovery",
+        "vbmeta"
+      ],
+      "extra_images": []
+    }
+  ]
+}
