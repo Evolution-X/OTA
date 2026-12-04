@@ -1,0 +1,28 @@
+{
+  "response": [
+    {
+      "maintainer": "Provasish Nandi",
+      "currently_maintained": true,
+      "oem": "Realme",
+      "device": "GT Neo 3T",
+      "filename": "EvolutionX-17.0-20261203-spartan-12.4-Official.zip",
+      "download": "https://cdn.evolution-x.org/spartan/17/EvolutionX-17.0-20261203-spartan-12.4-Official.zip/download",
+      "timestamp": 1796334416,
+      "md5": "db8f104b3411d21dfc8b18c1038a2102",
+      "sha256": "e4c73e3a34644e1c8112d6ebf837e0be805a9381623d2653e860a90a8614cf9e",
+      "size": 3408028982,
+      "version": "12.4",
+      "buildtype": "user",
+      "forum": "",
+      "firmware": "https://sourceforge.net/projects/rmx3371-builds/files/Firmware/A14-FW.zip/download",
+      "paypal": "",
+      "github": "provasish",
+      "initial_installation_images": [
+        "boot",
+        "dtbo",
+        "recovery"
+      ],
+      "extra_images": []
+    }
+  ]
+}
