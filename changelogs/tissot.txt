@@ -1,4 +1,4 @@
-This is Android 17 QPR0 with November 2026 security patches
+This is Evolution X 12.5, Android 17 QPR0 with December 2026 security patches
 
 Notes:
 ==============================
@@ -10,40 +10,31 @@ First install:
 
 Device changes:
 ==============================
-Bring back full Google app prebuilt
+None
 
 Notable ROM changes:
 ==============================
-ActivityCallerState: Avoid Bundle cast warning when reading EXTRA_STREAM
-BackgroundBlurDrawable: Skip the resend before the first blur frame
-Evolver: Add Blackhole screen off animation
-Evolver: DynamicBar: Add card style option
-Evolver: Use OmniJawsClient library
-FingerprintProvider: Stop calling setIgnoreDisplayTouches on unsupported HALs
-OmniJawsClient: Add API key and rate limit errors
-OmniJawsClient: Add precipitation chance and amount
-Settings: Extend volume stream steps to ring and notifications
-Settings: Link OmniJawsClient library
-Settings: VolumeSliderPreference: Observe stream max changes
-StorageManagerService: Fix NPE computing mount mode before services are ready
-SystemUI: Allow setting notification blur off the main thread when detached
-SystemUI: Clipboard: Allow smart action chips to launch their activity
-SystemUI: Drop the handwritten and words KNOWN_PLUGINS entries
-SystemUI: DynamicBar: Add card style option
-SystemUI: DynamicBar: Hide events while their app is open
-SystemUI: DynamicBar: Leave lock screen media to the chip
-SystemUI: Fix platform hooks regressions
-SystemUI: Hide network traffic first when status icons overflow
-SystemUI: Keep Bluetooth battery queries off the main thread
-SystemUI: Match stale clock plugin instances by component
-SystemUI: Prevent stale clock plugin registrations
-SystemUI: Satellite: Log unsupported satellite without a stack trace
-SystemUI: Use OmniJawsClient library
-SystemUI: media: detach the MediaHost view before AndroidView adopts it
-base: AudioService: Fixup restoring level post steps change
-base: Extend volume stream steps to ring and notifications
-clocks: Ship the LMO clocks in the Words plugin package
-core: trickystore: Clarify TEE probe failure log and drop its stack trace
-extras: fonts: Update Google Sans
-extras: fonts: Use google-sans-text as google-sans-flex fallback
-services: Add Blackhole screen off animation
+Added the MyUI, Harmony and One UI quick settings panel styles
+Added a ColorOS experience page in Evolver > Themes for turning the ColorOS parts on one at a time (shade, volume, lock screen, Dynamic Island and mobile icons)
+ColorOS panel: Added the ColorOS shade header, collapsed panel top, round clear-all button and lit media card
+Added dual shade, with headers for each side and tapping the header chips to switch sides
+Added a shade blur switch and a shade layout setting
+Added media seek bar styles with a picker and live preview
+Added the ColorOS volume panel plus expandable, One UI and MyUI volume styles, with a live preview
+Liquid Glass: Added a live preview, slider colors and an iOS look for the quick settings sliders
+Liquid Glass: Improved readability in the light theme
+Dynamic Island: Reworked the popups, card stack, call card and media card
+Dynamic Island: Added a ColorOS status glow, the next event as a peek chip, live updates and lock screen support
+Dynamic Bar: Added synced lyrics, lyrics translation, call speaker/mute toggles and live charging details
+All lyrics features now share one lyrics lookup
+OmniJaws: Added hourly and daily forecasts, precipitation and Open-Meteo location search
+Lock screen: Selected clock styles now stay selected after updates
+Added SIM PIN scramble layout
+Added Blackhole screen off animation
+Extended volume steps to ring and notifications
+Added open app, power menu, Circle to Search and silence call key actions
+Fixed network traffic not showing with auto-hide
+Fixed the cutout battery progress charging pulse burning CPU
+Fixed shade blur jank and notification blur trails
+Fixed shader cache loss on reload, with more stability fixes
+Merged December 2026 security patches
