@@ -1,4 +1,4 @@
-This is Android 17 QPR0 with November 2026 security patches
+This is Evolution X 12.5, Android 17 QPR0 with December 2026 security patches
 
 Notes:
 ==============================
@@ -9,174 +9,31 @@ Notes:
 
 Device changes:
 ==============================
-None
+Merge latest LineageOS common kernel upstream
 
 Notable ROM changes:
 ==============================
-Allow signature spoofing for ReVanced GmsCore
-ColumbusService: Drop SystemUISharedLib dependency
-ColumbusService: Let the system play quick tap haptics
-ColumbusService: Use lineage-sdk key actions
-ContextualSearch: Allow in-process callers from system_server
-Evolver: BootAnimation: Download the larger styles from the online catalog
-Evolver: BootAnimation: Pin the preview above the styles
-Evolver: Charging animation: Add a live preview
-Evolver: Charging animation: Convert the page's files to LF
-Evolver: Charging animation: Draw the chips as plain views
-Evolver: Charging animation: Pick the plug-in animation
-Evolver: Charging animation: Pin a style strip and preview the plug-in animations
-Evolver: Charging animation: Preview the effect on a scaled lock screen
-Evolver: ClockStyle: Draw the clock preview phone shell as a plain view
-Evolver: ClockStyle: switch to Lastochka font from astthillabeltaden
-Evolver: DynamicBar: Add morph animation toggle
-Evolver: DynamicBar: Add tap haptics toggle
-Evolver: DynamicBar: Use Settings.Secure setting keys
-Evolver: Extract a keybox on import
-Evolver: Fall back to the expiry when no renewal time is set
-Evolver: Fonts: Add a help footer to the font and emoji pages
-Evolver: Fonts: Add an emoji tab to the font preview page  
-Evolver: Fonts: Add downloadable Google Fonts
-Evolver: Fonts: Allow font files up to 64 MB
-Evolver: Fonts: Download emoji styles instead of bundling them
-Evolver: Fonts: Explain install failures and show apply progress
-Evolver: Fonts: Filter the font grid by look
-Evolver: Fonts: Pick the system font from a page with a live preview
-Evolver: Fonts: Preview fonts straight from the font map
-Evolver: Fonts: Remember a pending emoji restart or reboot
-Evolver: Fonts: Remember a pending reboot after a bundled emoji style
-Evolver: Fonts: Remember a pending restart, replace or remove a custom font
-Evolver: Fonts: Remove a duplicate typefaceOf from EmojiController
-Evolver: Fonts: Remove strings the font and emoji pages no longer use
-Evolver: Fonts: Save Google Fonts styles for offline use
-Evolver: Fonts: Show the stock font on the Default card
-Evolver: Fonts: Shrink the preview on scroll, try your own text
-Evolver: Fonts: Sort the Google Fonts list A to Z
-Evolver: Keep an empty PixelProps target list empty
-Evolver: Keep saved slider values on their steps
-Evolver: Load the font previews off the main thread
-Evolver: Lock clock: Load the font previews off the main thread
-Evolver: Move "Browse All Clocks" to strings
-Evolver: Previews: Add a shared stage view and height tiers
-Evolver: Previews: Draw the lock wallpaper behind the charging and pulse stages
-Evolver: Previews: Share the phone shell dimens and the small preview radius
-Evolver: Previews: Share the stage radius and padding
-Evolver: Pulse: Add a live preview
-Evolver: QuickSettings: Add a QS panel style preview  
-Evolver: QuickSettings: Add the Remix panel style and its look picker
-Evolver: QuickSettings: Draw the Remix looks in the panel style preview
-Evolver: QuickSettings: Draw the header preview reset as a plain button
-Evolver: QuickSettings: List the Remix looks as rows with previews
-Evolver: QuickSettings: Move the QS panel style to its own page
-Evolver: Save the keybox for another phone
-Evolver: Themes: Load the navbar and shape previews off the main thread
-Evolver: TrickyStore: Add an auto-add switch for new apps
-Evolver: TrickyStore: Export the generated Duck RKP keybox
-Evolver: UDFPS: Load icon and animation previews off the main thread
-Evolver: Use the default_value string for the Default array items
-Evolver: quicksettings: Stop restarting SystemUI on QS style changes 
-GameSpace: Add refresh rate lock and QS tile
-Keybox: Extract a keybox from a capture
-PhoneWindowManager: Add open app key action
-PhoneWindowManager: Add power menu, contextual search and silence call key actions
-PhoneWindowManager: Handle quick tap key action
-PhoneWindowManager: Play quick tap haptic feedback
-Sandbox: Take over the app lock unlock prompt from AppLocker
-Settings: Allow customizing volume stream steps  
-Settings: Guard volume sliders against an empty range
-SettingsLib: SliderPreference: Handle min equal to max
-SystemFonts: Drop the prebuilt emoji styles
-SystemUI: Add a base view for drawn charging animations
-SystemUI: Choose the plug-in charging animation
-SystemUI: ClockStyle: switch to Lastochka font from astthillabeltaden
-SystemUI: Draw charging animations in other makers' styles
-SystemUI: DynamicBar: Add haptic feedback on chip tap
-SystemUI: DynamicBar: Add haptic tick to panel buttons
-SystemUI: DynamicBar: Add press scale to panel buttons
-SystemUI: DynamicBar: Collapse keyguard panel on outside taps
-SystemUI: DynamicBar: Define setting keys in Settings.Secure
-SystemUI: DynamicBar: Drop AxQuickLook dependency
-SystemUI: DynamicBar: Drop tilt from swipe to dismiss
-SystemUI: DynamicBar: Morph chip into expanded panel
-SystemUI: DynamicBar: Morph keyguard chip into expanded panel
-SystemUI: DynamicBar: Morph notification alert card into chip
-SystemUI: DynamicBar: Remove unused Now Bar
-SystemUI: DynamicBar: Stagger expanded cards like a stack
-SystemUI: Fix statusbar logo visibility alongside DynamicBar
-SystemUI: Keep the QS slider tile sizes picked by dragging
-SystemUI: Optimize statusbar logo and follow user switches
-SystemUI: Pick the QS slider layout and look from edit mode
-SystemUI: Put Circles brightness and volume sliders by the media card
-SystemUI: QS: Fix edit mode crash on non-vector tile icons
-SystemUI: Save the QS slider place with the theme's changes
-SystemUI: Squish ongoing activity chips after refining
-SystemUI: qs: Add a repository for the QS panel style
-SystemUI: qs: Add my themes to the Remix customizer's Theme tab
-SystemUI: qs: Add my themes to the Remix panel style repository
-SystemUI: qs: Add the Add tab to the Remix customizer
-SystemUI: qs: Add the By the player place to the Remix Sliders tab
-SystemUI: qs: Add the Color and Mix tabs to the Remix customizer
-SystemUI: qs: Add the Remix QS editor
-SystemUI: qs: Add the Remix customizer dock
-SystemUI: qs: Add the Remix panel style ported from ResurrectedRemix
-SystemUI: qs: Add the Remix tiles when the Remix panel style is first picked
-SystemUI: qs: Add the footer chip to the Remix customizer's Mix tab
-SystemUI: qs: Add the media and volume sheets to the Remix customizer
-SystemUI: qs: Add the sheet of a picked tile to the Remix customizer
-SystemUI: qs: Add the tile preview host of the Remix customizer
-SystemUI: qs: Draw the Remix Media tile from the legacy media pipeline
-SystemUI: qs: Follow one QS panel style state
-SystemUI: qs: Pick, move, remove and add tiles in the Remix editor
-SystemUI: qs: Resize tiles by dragging in the Remix editor
-SystemUI: qs: Style the footer buttons of the Remix panel
-SystemUI: qs: Take the Remix tiles out of the default tile lists
-SystemUI: qs: Take the classic style from the style repository
-SystemUIGoogle: ambientmusic: Feed Now Playing to the dynamic island
-ThreeFingersSwipe: Harden gesture monitor lifecycle
-TrickyStore: Add an auto-target switch and wider exclusions
-TrickyStore: Check keybox revocation once a day in system_server only
-TrickyStore: Leave oversized attestation challenges to Keystore
-TrickyStore: Stop serving apps while switched off
-base: Allow customizing volume stream steps [1/2]
-base: Generate a certificate when attestation keys are missing
-biometrics: Handle HIDL fingerprint HAL death on scheduler handler
-bootanimation: Play styles downloaded from Settings
-codec2: client: Retry when the service dies during client creation
-codec2: vndk: Allow a process to force HIDL bufferpool block pools
-common: Replace AppLocker from speed dexpreopt apps
-core: pif: Spoof signature of all platform-signed packages for GMS
-core: trickystore: Do not keep vbmeta digest empty
-core: trickystore: Further harden boot key/hash
-core: trickystore: Prefer vendor patch prop
-custom_rom_hide: Allow hidden packages for explicitly granted apps
-extras: Drop Sans Serif overlays
-extras: Drop the prebuilt emoji styles
-extras: fonts: Add missing HarmonyOS Sans weight aliases
-extras: fonts: Define google-sans-flex-medium alias
-extras: fonts: Fix IBM Plex Sans weights
-extras: fonts: Fix NothingDot alias targets
-extras: fonts: Use google-sans as google-sans-flex fallback
-extras: sdk: Allow locking Settings with app lock
-extras: sdk: Honor app lock timeout after leaving an app
-extras: sdk: Play click sound on switch toggles
-extras: sdk: Use Sandbox's unlock prompt for app lock
-extras: sdk: compose: Add AxAlertDialog with shape-aware blur
-init: Create custom emoji font dir
-init: Report real vbmeta size
-init: Update safety net props
-installd: Add call to remove replaced emoji fonts
-installd: report incomplete app backup and restore failures
-installd: support large app backup and restore payloads
-libmedia: Search odm/etc/camera for media profiles
-lineage-sdk: Add open app key action
-lineage-sdk: Add power menu, contextual search and silence call key actions
-lineage-sdk: Add quick tap haptic effect extra
-lineage-sdk: Add quick tap key action
-overlay: Use google-sans-flex-medium for body medium font
-renderengine: Reshape Dolby Vision layers in client composition
-sepolicy: Add rules for custom emoji font
-sepolicy: Address denial for setting vbmeta prop   
-spoof: Honor empty PixelProps targets
-themes: Add Fluent UI to the downloadable emoji
-themes: Add Twemoji to the downloadable emoji
-themes: Add a catalog for downloadable emoji
-themes: Add the online boot animation catalog
+Added the MyUI, Harmony and One UI quick settings panel styles
+Added a ColorOS experience page in Evolver > Themes for turning the ColorOS parts on one at a time (shade, volume, lock screen, Dynamic Island and mobile icons)
+ColorOS panel: Added the ColorOS shade header, collapsed panel top, round clear-all button and lit media card
+Added dual shade, with headers for each side and tapping the header chips to switch sides
+Added a shade blur switch and a shade layout setting
+Added media seek bar styles with a picker and live preview
+Added the ColorOS volume panel plus expandable, One UI and MyUI volume styles, with a live preview
+Liquid Glass: Added a live preview, slider colors and an iOS look for the quick settings sliders
+Liquid Glass: Improved readability in the light theme
+Dynamic Island: Reworked the popups, card stack, call card and media card
+Dynamic Island: Added a ColorOS status glow, the next event as a peek chip, live updates and lock screen support
+Dynamic Bar: Added synced lyrics, lyrics translation, call speaker/mute toggles and live charging details
+All lyrics features now share one lyrics lookup
+OmniJaws: Added hourly and daily forecasts, precipitation and Open-Meteo location search
+Lock screen: Selected clock styles now stay selected after updates
+Added SIM PIN scramble layout
+Added Blackhole screen off animation
+Extended volume steps to ring and notifications
+Added open app, power menu, Circle to Search and silence call key actions
+Fixed network traffic not showing with auto-hide
+Fixed the cutout battery progress charging pulse burning CPU
+Fixed shade blur jank and notification blur trails
+Fixed shader cache loss on reload, with more stability fixes
+Merged December 2026 security patches
