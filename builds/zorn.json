@@ -1,0 +1,24 @@
+{
+  "response": [
+    {
+      "maintainer": "SnowyQuest",
+      "currently_maintained": true,
+      "oem": "Xiaomi",
+      "device": "POCO F7 Pro",
+      "filename": "EvolutionX-17.0-20261205-zorn-12.4-Official.zip",
+      "download": "https://cdn.evolution-x.org/zorn/17/EvolutionX-17.0-20261205-zorn-12.4-Official.zip/download",
+      "timestamp": 1796483623,
+      "md5": "33047d245dbc75da7362d1c4fff87665",
+      "sha256": "4631f9408d4579d8dd0a497ce89ac0ce4f11dd141fb12e6ef827d264e21f61c4",
+      "size": 3992759218,
+      "version": "12.4",
+      "buildtype": "user",
+      "forum": "https://xdaforums.com/t/rom-17-zorn-official-evolutionx-12-4-for-poco-f7-pro.4808918/",
+      "firmware": "",
+      "paypal": "",
+      "github": "SnowyQuest",
+      "initial_installation_images": [],
+      "extra_images": []
+    }
+  ]
+}
