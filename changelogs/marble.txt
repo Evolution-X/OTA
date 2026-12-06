@@ -4,57 +4,104 @@ Notes:
 ==============================
 - Final stock global firmware is pre-included. You may flash the final firmware for your device's variant/region.
 - First install of this update will replace your current recovery to stock evo recovery.
-- You may keep the new stock evo recovery or flash https://github.com/nekoshirro/android_device_xiaomi_marble-orangefox/releases/download/fox16-20261130-1209-a01ac3c/OrangeFox-R12.0_A16-5.10-6.6-Beta-marble.zip after the ROM.
+- You may keep the new stock evo recovery or flash https://github.com/nekoshirro/android_device_xiaomi_marble-orangefox/releases/download/fox16-20261205-0023-34af2f9/OrangeFox-R12.0_A16-5.10-6.6-Beta-marble.zip after the ROM.
 - Always dirty flash at your own risk. If your device bootloops, revert to an older build that boots.
-- KSU Next is pre-included. Install the latest KSU Next manager, or the official KernelSU, BakaSU or SukiSU manager.
 - Includes POCO camera and Dolby Atmos and Dolby Vision.
 - Credits to Arian16k, GR, Chaitanya, Adrianyyyy.
 
 Device changes:
 ==============================
-Merged the LineageOS 6.6 common kernel with November 2026 security patches (6.6.144)
-KernelSU Next now works with the official KernelSU, BakaSU and SukiSU managers
-Touchscreen: Added a charger noise mode, fixed gestures and improved touch response
-Display: Added 30 Hz AOD idle and synced the panel init with HyperOS 3.0.4.0
-Added Pixel Even Dimmer
-Auto brightness now corrects for screen light reaching the under-display light sensor
-Updated HDR10+ from HyperOS 3.0.4.0 and added hardware SDR dimming for Ultra HDR
-Enabled LiveDisplay picture adjustment
-Improved 120 Hz scrolling smoothness
-Dolby Vision now uses the marble stock decoders and supports 4K60 HEVC playback
-Dolby Atmos: Fixed 15-band presets, preset import/export and AutoEQ
-Dolby Atmos: Settings are now saved per output device
-Hotspot can now run on 2.4 GHz and 5 GHz at the same time
-Added Dual-STA Wi-Fi support
-Aligned the GPS configs with stock
-Added 3 fast charging speeds
-Improved vibration effects and fixed the stock haptic mappings
-Fixed sensor stability
-Fix Netflix L1 support
+ANDROID: binder: Require RT group leader on RenderThread UI inheritance
+ARM: dts: msm: marble: Fix non-monotone GPU BCL cooling states
+ARM: dts: msm: ukee: Disable PCIe RC0 ASPM L0s
+ARM: dts: msm: ukee: Route UFS IRQ prime-mask to Prime core
+ARM64: configs: waipio_perf: Drop WIRELESS_REVERSE_CLOSE after disabling MI_WIRELESS
+Add 364 MHz GPU min_freq to launch and resume boosts
+Add batterysecret to usb group
+Drop Kernel SU next support
+Enable multi-internet STA concurrency
+Extract all stock vibrator effects
+Extract libmis_plugin_vidhance and patch its GraphicBuffer size
+Map primitive vibrator effects to matching stock waveforms
+Patch libqcodec2_core.so RGBA8888_UBWC colorimetry
+Ship all stock vibrator effects
+aidl: fingerprint: Don't crash when no HAL module opens
+asoc: lpass-cdc-tx-macro: Prevent headset bounce from saving muted volume
+audio: Fix usecaseKvManager typos and add speaker mic LL graph
+display-drivers: Re-enable ESD IRQ on DOZE exit and harden panel lock ordering
+dolby: Fix repository handle leaks and replace polling with TaskStackListener
+dolby: Migrate DMS and Codec2 init_rc and vintf_fragments to Soong
+dolby: Patch c2-default-service-dax ComponentStore sizes for Android 17
+dolby: app: Preserve stock dax-default.xml overrides and fix repository leaks
+dolby: vision: Fix double-free of death cookie on linkToDeath failure
+input: fingerprint: fpc_1540: Handle BLANK_LP and fix notifier retry
+input: fingerprint: goodix_tee: Fix gf_open unlock path and panel notifier edge cases
+input: fingerprint: Unregister panel notifier on disable/release
+input: touchscreen: goodix_berlin_driver: Defer xiaomi_touch init and serialize gesture work
+light: Bundle libaidlcommonsupport into the extension lib
+light: Port CWB-based UDALS bleed compensation
+msm: kgsl: Use rt_mutex for adreno_dispatcher lock
+msm: vidc: waipio: Expose SIGNAL_COLOR_INFO control for encoders
+overlay: Pad status bar content around the cutout
+parts: Introduce Charge Boost
+power: supply: qti_battery_charger: Expose state_of_health on battery power_supply
+power: supply: qti_battery_charger: Fix sysfs stack overflows and disable MI_WIRELESS
+power: supply: qti_battery_charger: Init blank_state and quiet update log
+sched/walt: input-boost: Fix cpufreq_cpu_put leak and unlock on error
+sepolicy: Allow camera HAL to read kgsl sysfs
+sepolicy: Allow Parts to write the charge nodes
+thermal: mi_thermal_interface: Fix sysfs format strings and cleanup paths
+touch: goodix_berlin: Cancel gesture_work before flush and ACK after input_sync
+vibrator: Calibrate SLOW_RISE and LOW_TICK primitive gains
+vibrator: effect: Map primitives to matching vendor effects
 
 Notable ROM changes:
 ==============================
-Added the MyUI, Harmony and One UI quick settings panel styles
-Added a ColorOS experience page in Evolver > Themes for turning the ColorOS parts on one at a time (shade, volume, lock screen, Dynamic Island and mobile icons)
-ColorOS panel: Added the ColorOS shade header, collapsed panel top, round clear-all button and lit media card
-Added dual shade, with headers for each side and tapping the header chips to switch sides
-Added a shade blur switch and a shade layout setting
-Added media seek bar styles with a picker and live preview
-Added the ColorOS volume panel plus expandable, One UI and MyUI volume styles, with a live preview
-Liquid Glass: Added a live preview, slider colors and an iOS look for the quick settings sliders
-Liquid Glass: Improved readability in the light theme
-Dynamic Island: Reworked the popups, card stack, call card and media card
-Dynamic Island: Added a ColorOS status glow, the next event as a peek chip, live updates and lock screen support
-Dynamic Bar: Added synced lyrics, lyrics translation, call speaker/mute toggles and live charging details
-All lyrics features now share one lyrics lookup
-OmniJaws: Added hourly and daily forecasts, precipitation and Open-Meteo location search
-Lock screen: Selected clock styles now stay selected after updates, and the Text clock was removed
-Added SIM PIN scramble layout
-Added Blackhole screen off animation
-Extended volume steps to ring and notifications
-Added open app, power menu, Circle to Search and silence call key actions
-Fixed network traffic not showing with auto-hide
-Fixed the cutout battery progress charging pulse burning CPU
-Fixed shade blur jank and notification blur trails
-Fixed shader cache loss on reload, with more stability fixes
-Merged December 2026 security patches
+AxSpoofManager: Notify about revoked and expiring keyboxes
+Display: Delay one-shot auto-brightness sensor shutdown
+Display: Stop light sensor when switching to one-shot auto-brightness
+Evolver: Harden PIF and TrickyStore imports
+Evolver: PlayIntegrityFix: Add channel picker and show Android version
+Evolver: TrickyStore: Add keybox alerts switch
+KeyCombinationManager: Ignore keys outside registered chords
+Keyguard: Accept PIN digits from keyboard layout character map
+PixelDeviceRepository: Add Beta channel and track release of profiles
+PixelDeviceRepository: Update fallback profiles
+Settings: Fix navbar showing when QS is expanded and collapsed
+Settings: Handle missing wallpaper picker
+Settings: Keep individual hotspot band choices visible
+Settings: Reset mobile data always on developer setting correctly
+Settings: stop logspill from ProcessStats
+SettingsProvider: restrict issuer keybox reads to the system UID
+SystemUI: BatteryBar: Make charging animation cheaper
+SystemUI: Cache QS header image in a hardware layer
+SystemUI: ColorOS QS: Fade the panel in under its own cascade
+SystemUI: ColorOS volume: Don't slim sliders while expanded
+SystemUI: ColorOS volume: Fix slim bar offset on the left
+SystemUI: Don't leak RotationButtonController's settings observer
+SystemUI: DynamicBar: Track foreground app on the default display only
+SystemUI: Reuse bound icon styles in the notification shelf
+SystemUI: Reuse scene transition state and element registration
+SystemUI: Revert scene lockscreen ambient card and chip layout
+SystemUI: Size the charging pulse overlay to the cutout ring
+ThemeEngine: Deliver theme changes on the main thread
+TrickyStore: isolate the TEE probe keystore alias
+TrickyStore: keep RSA-OAEP MGF authorizations on imported keys
+TrickyStore: reject oversized and entity-bearing issuer XML
+add isLoggable check to overly verbose PrefCtrlListHelper log statement
+audio: parrot: Allow hi-res rates on wired headset/headphones
+bluetooth: fix DISALLOW_CONFIG_BLUETOOTH blocking settings toggle
+core: Protect the boot animation style broadcast
+display: init: Don't enable the large comp cycle perf hint for ukee
+fix contacts access toggle in pairing dialog for BT hands-free devices
+hal: Guard against missing handset device in VoIP HAC customization
+keystore: Re-sign pre-existing attested chains for all TrickyStore targets
+pal: Protect streams with user counter during A2DP capture resume
+pal: Skip missing MFC module during ULL record device switch
+pm: Report Mosey's Pixel signature to GMS
+renderengine: Render full-screen blur backdrop at half resolution
+sdm: Set CRTC active to 0 on deferred PowerOff in SetupAtomic
+spoof: Align AxSpoofManager keybox URL with Evolver and reset revocation metadata
+thermal-hal: Add ukee_specific skin thermal config using quiet_therm
+trickystore: detect legacy Keymaster before launch API fallback
+wm: Let LMOFreeform handle back on its task roots
