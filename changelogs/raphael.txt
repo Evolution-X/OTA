@@ -4,36 +4,56 @@ Notes:
 ==============================
 - LineageOS-based source. crDroid trees. Signed build.
 - Always dirty flash at your own risk. If your device bootloops, revert to an older build that boots.
-- Kernel is already pre-rooted with KSU Next. Just install the latest KSU Next app (spoofed).
 
 Device changes:
 ==============================
-Merge LineageOS common kernel
-Merge LineageOS common tree changes
+Restore Kernel SU next and SUSFS support
+Merge LineageOS latest common kernel changes
 
 Notable ROM changes:
 ==============================
-Added the MyUI, Harmony and One UI quick settings panel styles
-Added a ColorOS experience page in Evolver > Themes for turning the ColorOS parts on one at a time (shade, volume, lock screen, Dynamic Island and mobile icons)
-ColorOS panel: Added the ColorOS shade header, collapsed panel top, round clear-all button and lit media card
-Added dual shade, with headers for each side and tapping the header chips to switch sides
-Added a shade blur switch and a shade layout setting
-Added media seek bar styles with a picker and live preview
-Added the ColorOS volume panel plus expandable, One UI and MyUI volume styles, with a live preview
-Liquid Glass: Added a live preview, slider colors and an iOS look for the quick settings sliders
-Liquid Glass: Improved readability in the light theme
-Dynamic Island: Reworked the popups, card stack, call card and media card
-Dynamic Island: Added a ColorOS status glow, the next event as a peek chip, live updates and lock screen support
-Dynamic Bar: Added synced lyrics, lyrics translation, call speaker/mute toggles and live charging details
-All lyrics features now share one lyrics lookup
-OmniJaws: Added hourly and daily forecasts, precipitation and Open-Meteo location search
-Lock screen: Selected clock styles now stay selected after updates
-Added SIM PIN scramble layout
-Added Blackhole screen off animation
-Extended volume steps to ring and notifications
-Added open app, power menu, Circle to Search and silence call key actions
-Fixed network traffic not showing with auto-hide
-Fixed the cutout battery progress charging pulse burning CPU
-Fixed shade blur jank and notification blur trails
-Fixed shader cache loss on reload, with more stability fixes
-Merged December 2026 security patches
+AxSpoofManager: Notify about revoked and expiring keyboxes
+Display: Delay one-shot auto-brightness sensor shutdown
+Display: Stop light sensor when switching to one-shot auto-brightness
+Evolver: Harden PIF and TrickyStore imports
+Evolver: PlayIntegrityFix: Add channel picker and show Android version
+Evolver: TrickyStore: Add keybox alerts switch
+KeyCombinationManager: Ignore keys outside registered chords
+Keyguard: Accept PIN digits from keyboard layout character map
+PixelDeviceRepository: Add Beta channel and track release of profiles
+PixelDeviceRepository: Update fallback profiles
+Settings: Fix navbar showing when QS is expanded and collapsed
+Settings: Handle missing wallpaper picker
+Settings: Keep individual hotspot band choices visible
+Settings: Reset mobile data always on developer setting correctly
+Settings: stop logspill from ProcessStats
+SettingsProvider: restrict issuer keybox reads to the system UID
+SystemUI: BatteryBar: Make charging animation cheaper
+SystemUI: Cache QS header image in a hardware layer
+SystemUI: ColorOS QS: Fade the panel in under its own cascade
+SystemUI: ColorOS volume: Don't slim sliders while expanded
+SystemUI: ColorOS volume: Fix slim bar offset on the left
+SystemUI: Don't leak RotationButtonController's settings observer
+SystemUI: DynamicBar: Loop the island media bars instead of following audio
+SystemUI: DynamicBar: Track foreground app on the default display only
+SystemUI: Reuse bound icon styles in the notification shelf
+SystemUI: Reuse scene transition state and element registration
+SystemUI: Revert scene lockscreen ambient card and chip layout
+SystemUI: Size the charging pulse overlay to the cutout ring
+ThemeEngine: Deliver theme changes on the main thread
+TrickyStore: isolate the TEE probe keystore alias
+TrickyStore: keep RSA-OAEP MGF authorizations on imported keys
+TrickyStore: reject oversized and entity-bearing issuer XML
+add isLoggable check to overly verbose PrefCtrlListHelper log statement
+base: Adapt VoLTE icon to combined signal icon
+bluetooth: fix DISALLOW_CONFIG_BLUETOOTH blocking settings toggle
+core: Protect the boot animation style broadcast
+fix contacts access toggle in pairing dialog for BT hands-free devices
+keystore: Re-sign pre-existing attested chains for all TrickyStore targets
+pm: Report Mosey's Pixel signature to GMS
+renderengine: Render full-screen blur backdrop at half resolution
+services: Fix Blackhole screen-off animation
+spoof: Align AxSpoofManager keybox URL with Evolver and reset revocation metadata
+thermal-hal: Add ukee_specific skin thermal config using quiet_therm
+trickystore: detect legacy Keymaster before launch API fallback
+wm: Let LMOFreeform handle back on its task roots
