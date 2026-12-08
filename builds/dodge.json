@@ -1,0 +1,31 @@
+{
+  "response": [
+    {
+      "maintainer": "OscarM1019",
+      "currently_maintained": true,
+      "oem": "OnePlus",
+      "device": "13",
+      "filename": "EvolutionX-17.0-20261206-dodge-12.5-Official.zip",
+      "download": "https://cdn.evolution-x.org/dodge/17/EvolutionX-17.0-20261206-dodge-12.5-Official.zip/download",
+      "timestamp": 1796620998,
+      "md5": "d658a145b1283f1bca661c1abaa7efbd",
+      "sha256": "777ad89cf25c90bc069e50c41932f1d1a05e35a581715642dc442f032a2cb089",
+      "size": 5358020613,
+      "version": "12.5",
+      "buildtype": "userdebug",
+      "forum": "",
+      "firmware": "",
+      "paypal": "https://paypal.me/osmjr1019",
+      "github": "osm1019",
+      "initial_installation_images": [
+        "boot",
+        "dtbo",
+        "recovery",
+        "vendor_boot"
+      ],
+      "extra_images": [
+        "init_boot"
+      ]
+    }
+  ]
+}
