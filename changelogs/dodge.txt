@@ -1,0 +1,35 @@
+This is Evolution X 12.5, Android 17 QPR0 with December 2026 security patches
+
+Device changes:
+==============================
+Updated to latest LOS Device Source
+Updated OP Camera to latest device source
+
+
+Notable ROM changes:
+==============================
+Added the MyUI, Harmony and One UI quick settings panel styles
+Added a ColorOS experience page in Evolver > Themes for turning the ColorOS parts on one at a time (shade, volume, lock screen, Dynamic Island and mobile icons)
+ColorOS panel: Added the ColorOS shade header, collapsed panel top, round clear-all button and lit media card
+Added dual shade, with headers for each side and tapping the header chips to switch sides
+Added a shade blur switch and a shade layout setting
+Added media seek bar styles with a picker and live preview
+Added the ColorOS volume panel plus expandable, One UI and MyUI volume styles, with a live preview
+Liquid Glass: Added a live preview, slider colors and an iOS look for the quick settings sliders
+Liquid Glass: Improved readability in the light theme
+Dynamic Island: Reworked the popups, card stack, call card and media card
+Dynamic Island: Added a ColorOS status glow, the next event as a peek chip, live updates and lock screen support
+Dynamic Bar: Added synced lyrics, lyrics translation, call speaker/mute toggles and live charging details
+All lyrics features now share one lyrics lookup
+OmniJaws: Added hourly and daily forecasts, precipitation and Open-Meteo location search
+Lock screen: Selected clock styles now stay selected after updates
+Added SIM PIN scramble layout
+Added Blackhole screen off animation
+Extended volume steps to ring and notifications
+Added open app, power menu, Circle to Search and silence call key actions
+Fixed network traffic not showing with auto-hide
+Fixed the cutout battery progress charging pulse burning CPU
+Fixed shade blur jank and notification blur trails
+Fixed shader cache loss on reload, with more stability fixes
+Merged December 2026 security patches
+https://github.com/Evolution-X/changelog/blob/cnb/changelogs/2026-12-07.txt
