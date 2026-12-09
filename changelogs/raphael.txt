@@ -7,7 +7,7 @@ Notes:
 
 Device changes:
 ==============================
-Drop Kernel SU next support
+Restore Kernel SU next and SUSFS support
 Merge LineageOS latest common kernel changes
 
 Notable ROM changes:
@@ -34,6 +34,7 @@ SystemUI: ColorOS QS: Fade the panel in under its own cascade
 SystemUI: ColorOS volume: Don't slim sliders while expanded
 SystemUI: ColorOS volume: Fix slim bar offset on the left
 SystemUI: Don't leak RotationButtonController's settings observer
+SystemUI: DynamicBar: Loop the island media bars instead of following audio
 SystemUI: DynamicBar: Track foreground app on the default display only
 SystemUI: Reuse bound icon styles in the notification shelf
 SystemUI: Reuse scene transition state and element registration
@@ -44,18 +45,14 @@ TrickyStore: isolate the TEE probe keystore alias
 TrickyStore: keep RSA-OAEP MGF authorizations on imported keys
 TrickyStore: reject oversized and entity-bearing issuer XML
 add isLoggable check to overly verbose PrefCtrlListHelper log statement
-audio: parrot: Allow hi-res rates on wired headset/headphones
+base: Adapt VoLTE icon to combined signal icon
 bluetooth: fix DISALLOW_CONFIG_BLUETOOTH blocking settings toggle
 core: Protect the boot animation style broadcast
-display: init: Don't enable the large comp cycle perf hint for ukee
 fix contacts access toggle in pairing dialog for BT hands-free devices
-hal: Guard against missing handset device in VoIP HAC customization
 keystore: Re-sign pre-existing attested chains for all TrickyStore targets
-pal: Protect streams with user counter during A2DP capture resume
-pal: Skip missing MFC module during ULL record device switch
 pm: Report Mosey's Pixel signature to GMS
 renderengine: Render full-screen blur backdrop at half resolution
-sdm: Set CRTC active to 0 on deferred PowerOff in SetupAtomic
+services: Fix Blackhole screen-off animation
 spoof: Align AxSpoofManager keybox URL with Evolver and reset revocation metadata
 thermal-hal: Add ukee_specific skin thermal config using quiet_therm
 trickystore: detect legacy Keymaster before launch API fallback
