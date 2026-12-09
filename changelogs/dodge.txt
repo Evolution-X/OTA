@@ -2,8 +2,7 @@ This is Evolution X 12.5, Android 17 QPR0 with December 2026 security patches
 
 Device changes:
 ==============================
-Updated to latest LOS Device Source
-Updated OP Camera to latest device source
+Fixed Device source Issues
 
 
 Notable ROM changes:
