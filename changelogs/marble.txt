@@ -11,97 +11,92 @@ Notes:
 
 Device changes:
 ==============================
-ANDROID: binder: Require RT group leader on RenderThread UI inheritance
-ARM: dts: msm: marble: Fix non-monotone GPU BCL cooling states
-ARM: dts: msm: ukee: Disable PCIe RC0 ASPM L0s
-ARM: dts: msm: ukee: Route UFS IRQ prime-mask to Prime core
-ARM64: configs: waipio_perf: Drop WIRELESS_REVERSE_CLOSE after disabling MI_WIRELESS
-Add 364 MHz GPU min_freq to launch and resume boosts
-Add batterysecret to usb group
-Drop Kernel SU next support
-Enable multi-internet STA concurrency
-Extract all stock vibrator effects
-Extract libmis_plugin_vidhance and patch its GraphicBuffer size
-Map primitive vibrator effects to matching stock waveforms
-Patch libqcodec2_core.so RGBA8888_UBWC colorimetry
-Ship all stock vibrator effects
-aidl: fingerprint: Don't crash when no HAL module opens
-asoc: lpass-cdc-tx-macro: Prevent headset bounce from saving muted volume
-audio: Fix usecaseKvManager typos and add speaker mic LL graph
-display-drivers: Re-enable ESD IRQ on DOZE exit and harden panel lock ordering
-dolby: Fix repository handle leaks and replace polling with TaskStackListener
-dolby: Migrate DMS and Codec2 init_rc and vintf_fragments to Soong
-dolby: Patch c2-default-service-dax ComponentStore sizes for Android 17
-dolby: app: Preserve stock dax-default.xml overrides and fix repository leaks
-dolby: vision: Fix double-free of death cookie on linkToDeath failure
-input: fingerprint: fpc_1540: Handle BLANK_LP and fix notifier retry
-input: fingerprint: goodix_tee: Fix gf_open unlock path and panel notifier edge cases
-input: fingerprint: Unregister panel notifier on disable/release
-input: touchscreen: goodix_berlin_driver: Defer xiaomi_touch init and serialize gesture work
-light: Bundle libaidlcommonsupport into the extension lib
-light: Port CWB-based UDALS bleed compensation
-msm: kgsl: Use rt_mutex for adreno_dispatcher lock
-msm: vidc: waipio: Expose SIGNAL_COLOR_INFO control for encoders
-overlay: Pad status bar content around the cutout
-parts: Introduce Charge Boost
-power: supply: qti_battery_charger: Expose state_of_health on battery power_supply
-power: supply: qti_battery_charger: Fix sysfs stack overflows and disable MI_WIRELESS
-power: supply: qti_battery_charger: Init blank_state and quiet update log
-sched/walt: input-boost: Fix cpufreq_cpu_put leak and unlock on error
-sepolicy: Allow camera HAL to read kgsl sysfs
-sepolicy: Allow Parts to write the charge nodes
-thermal: mi_thermal_interface: Fix sysfs format strings and cleanup paths
-touch: goodix_berlin: Cancel gesture_work before flush and ACK after input_sync
-vibrator: Calibrate SLOW_RISE and LOW_TICK primitive gains
-vibrator: effect: Map primitives to matching vendor effects
+Configure powerkey input boost
+Enable atomic DRM brightness prop and harden RawLightNotifier
+Further reduce uclamp values
+Load panel_event_notifier from vendor_boot
+Make measured_fps world-readable again
+Merge branch 'android15-6.6-lts' of https://android.googlesource.com/kernel/common
+Migrate to common libqti-perfd-client and power-libperfmgr
+Restore QTI WALT frame-rate tuning
+Set qcom-battery node permissions from init
+Ship source recovery with Rom
+asoc: lpass-cdc-tx-macro: Guard NULL component and clear global priv on remove
+camera: Avoid re-arming torch LEDs on disable and fix default level
+display-drivers: sde: Use backlight_update_status in cooling callback
+display: sde: Harden DRM atomic brightness kickoff and video engine disable
+dolby: vision: Release AIDL component on creation error paths
+input: touchscreen: goodix_berlin_driver: Add per-gesture CPU latency QoS
+input: touchscreen: goodix_berlin_driver: Pre-allocate DMA-safe SPI buffers
+light: Align SLPI batch cadence and bypass CWB in bright sunlight
+overlay: Refresh lockscreen charging info every second
+overlay: Show turbo charging on Xiaomi fast chargers
+parts: perfmon: Read CPU/GPU temps from tsens zones
+parts: thermal: Enable per-app thermal profiles by default
+post_boot: Adapt core_ctl and memlat tuning to 6.6
+power: supply: qti_battery_charger: Bound verify_digest kbuf_1s buffer
+powerhint: Add GAME mode tuning
+powerhint: Enable ADPF heuristic boost
+powerhint: Enable ADPF hint sessions
+powerhint: Import ukee boosts from the QTI perf HAL
+sdm: Fix DRM atomic brightness property path and deduplicate DBV updates
+sepolicy: Allow SystemUI to read thermal zones
+sepolicy: Drop unused and redundant Parts rules
+vibrator: Use notificationRemove for LOW_TICK
+wlan: Quiet INFO kmsg spam and harden QCA6490 roaming stability
+wlan: dp: Acquire runtime PM sync before querying REO RX hw stats
 
 Notable ROM changes:
 ==============================
-AxSpoofManager: Notify about revoked and expiring keyboxes
-Display: Delay one-shot auto-brightness sensor shutdown
-Display: Stop light sensor when switching to one-shot auto-brightness
-Evolver: Harden PIF and TrickyStore imports
-Evolver: PlayIntegrityFix: Add channel picker and show Android version
-Evolver: TrickyStore: Add keybox alerts switch
-KeyCombinationManager: Ignore keys outside registered chords
-Keyguard: Accept PIN digits from keyboard layout character map
-PixelDeviceRepository: Add Beta channel and track release of profiles
-PixelDeviceRepository: Update fallback profiles
-Settings: Fix navbar showing when QS is expanded and collapsed
-Settings: Handle missing wallpaper picker
-Settings: Keep individual hotspot band choices visible
-Settings: Reset mobile data always on developer setting correctly
-Settings: stop logspill from ProcessStats
-SettingsProvider: restrict issuer keybox reads to the system UID
-SystemUI: BatteryBar: Make charging animation cheaper
-SystemUI: Cache QS header image in a hardware layer
-SystemUI: ColorOS QS: Fade the panel in under its own cascade
-SystemUI: ColorOS volume: Don't slim sliders while expanded
-SystemUI: ColorOS volume: Fix slim bar offset on the left
-SystemUI: Don't leak RotationButtonController's settings observer
-SystemUI: DynamicBar: Track foreground app on the default display only
-SystemUI: Reuse bound icon styles in the notification shelf
-SystemUI: Reuse scene transition state and element registration
-SystemUI: Revert scene lockscreen ambient card and chip layout
-SystemUI: Size the charging pulse overlay to the cutout ring
-ThemeEngine: Deliver theme changes on the main thread
-TrickyStore: isolate the TEE probe keystore alias
-TrickyStore: keep RSA-OAEP MGF authorizations on imported keys
-TrickyStore: reject oversized and entity-bearing issuer XML
-add isLoggable check to overly verbose PrefCtrlListHelper log statement
-audio: parrot: Allow hi-res rates on wired headset/headphones
-bluetooth: fix DISALLOW_CONFIG_BLUETOOTH blocking settings toggle
-core: Protect the boot animation style broadcast
-display: init: Don't enable the large comp cycle perf hint for ukee
-fix contacts access toggle in pairing dialog for BT hands-free devices
-hal: Guard against missing handset device in VoIP HAC customization
-keystore: Re-sign pre-existing attested chains for all TrickyStore targets
-pal: Protect streams with user counter during A2DP capture resume
-pal: Skip missing MFC module during ULL record device switch
-pm: Report Mosey's Pixel signature to GMS
-renderengine: Render full-screen blur backdrop at half resolution
-sdm: Set CRTC active to 0 on deferred PowerOff in SetupAtomic
-spoof: Align AxSpoofManager keybox URL with Evolver and reset revocation metadata
-thermal-hal: Add ukee_specific skin thermal config using quiet_therm
-trickystore: detect legacy Keymaster before launch API fallback
-wm: Let LMOFreeform handle back on its task roots
+Add missing STORAGE_INTERNAL permission for BackupRestoreConfirmation
+AxSpoofManager: Don't auto-target new installs by default
+DeviceSettingServiceConnection: catch SecurityException from binder call
+DuckRkp: Respect refusals and backoff, report request health
+Dynamic island: Let the island be made wider
+Dynamic island: Morph Penguin island cards out of the capsule
+Evolver: Add a fluid motion switch for the Penguin island
+Evolver: DynamicIsland: Explain the side margin and popup background
+Evolver: LockScreen: Add Create My Widget entry
+Evolver: Show Duck RKP refusals, retry delay and health
+Evolver: StatusBar: Add an HD calling indicator style picker
+Evolver: TrickyStore: Default auto-add new apps to off
+Fix crash when moving floating app to split screen
+LineageParts: Keep lineage-sdk parcelables intact under R8
+QS: Draw MyUI tile icons like the other panels
+Revert "SystemUI: Prevent UDFPS screen flash during sleep transition"
+Settings: Allow injecting display tiles above refresh rate controls
+Settings: Keep LineagePreferenceLib PartInfo intact under R8
+SettingsGoogle: Sync display settings
+SystemUI: Add a badge style for the HD calling indicator
+SystemUI: Apply album art clock colors on the main thread
+SystemUI: Claim sideways card drags before the shade switch
+SystemUI: DynamicBar: Loop the island media bars instead of following audio
+SystemUI: DynamicIsland: Follow window blur while a card is open
+SystemUI: DynamicIsland: Make the height scale work below 100%
+SystemUI: Hold the glass press until the tap timeout
+SystemUI: Match stacked mobile icon spacing to legacy icons
+SystemUI: Recompute glass clip before each frame
+SystemUI: Show a slot-aware HD calling badge on the stacked mobile icon
+SystemUI: Show status bar icons for groups with a silent summary
+SystemUI: Size the keyguard clock from what the lockscreen will show
+SystemUI: Survive tile components that no longer resolve
+SystemUI: don't crash when the transition leash is released before cleanup
+WallpaperDepthUtils: Keep the depth subject on gallery wallpaper changes
+base: Adapt VoLTE icon to combined signal icon
+camera: add media.offline service for the Nothing Camera
+camera: harden media.offline service
+codec2: client: Reject component interfaces without an IConfigurable
+core: trickystore: Align attested OS version and patch with the spoofed build
+core: trickystore: Attest a current KeyMint version for generated leaves
+core: trickystore: Cap attested version below the module-hash gate
+core: trickystore: Implement the keystore2 certificate post-processor
+core: trickystore: Restore hardware generateKey for LEAF_HACK attestation
+keystore2: Add keybox certificate post-processor fallback
+keystore2: Keep the KeyMint error when software attestation is declined
+lineage-sdk: Don't crash readers on skewed parcels
+renderengine: copy blur input for layers with blur regions
+sepolicy: Allow the trickystore keystore cert post-processor
+services: Fix Blackhole screen-off animation
+services: Handle single duration vibration patterns
+services: Remove overlays whose files are gone
+wm: Fix menu only opening once on legacy apps
