@@ -13,27 +13,52 @@ Merge latest LineageOS common kernel upstream
 
 Notable ROM changes:
 ==============================
-Added the MyUI, Harmony and One UI quick settings panel styles
-Added a ColorOS experience page in Evolver > Themes for turning the ColorOS parts on one at a time (shade, volume, lock screen, Dynamic Island and mobile icons)
-ColorOS panel: Added the ColorOS shade header, collapsed panel top, round clear-all button and lit media card
-Added dual shade, with headers for each side and tapping the header chips to switch sides
-Added a shade blur switch and a shade layout setting
-Added media seek bar styles with a picker and live preview
-Added the ColorOS volume panel plus expandable, One UI and MyUI volume styles, with a live preview
-Liquid Glass: Added a live preview, slider colors and an iOS look for the quick settings sliders
-Liquid Glass: Improved readability in the light theme
-Dynamic Island: Reworked the popups, card stack, call card and media card
-Dynamic Island: Added a ColorOS status glow, the next event as a peek chip, live updates and lock screen support
-Dynamic Bar: Added synced lyrics, lyrics translation, call speaker/mute toggles and live charging details
-All lyrics features now share one lyrics lookup
-OmniJaws: Added hourly and daily forecasts, precipitation and Open-Meteo location search
-Lock screen: Selected clock styles now stay selected after updates
-Added SIM PIN scramble layout
-Added Blackhole screen off animation
-Extended volume steps to ring and notifications
-Added open app, power menu, Circle to Search and silence call key actions
-Fixed network traffic not showing with auto-hide
-Fixed the cutout battery progress charging pulse burning CPU
-Fixed shade blur jank and notification blur trails
-Fixed shader cache loss on reload, with more stability fixes
-Merged December 2026 security patches
+Add missing STORAGE_INTERNAL permission for BackupRestoreConfirmation
+AxSpoofManager: Don't auto-target new installs by default
+DeviceSettingServiceConnection: catch SecurityException from binder call
+DuckRkp: Respect refusals and backoff, report request health
+Dynamic island: Let the island be made wider
+Dynamic island: Morph Penguin island cards out of the capsule
+Evolver: Add a fluid motion switch for the Penguin island
+Evolver: DynamicIsland: Explain the side margin and popup background
+Evolver: LockScreen: Add Create My Widget entry
+Evolver: Show Duck RKP refusals, retry delay and health
+Evolver: StatusBar: Add an HD calling indicator style picker
+Evolver: TrickyStore: Default auto-add new apps to off
+Fix crash when moving floating app to split screen
+LineageParts: Keep lineage-sdk parcelables intact under R8
+QS: Draw MyUI tile icons like the other panels
+Revert "SystemUI: Prevent UDFPS screen flash during sleep transition"
+Settings: Allow injecting display tiles above refresh rate controls
+Settings: Keep LineagePreferenceLib PartInfo intact under R8
+SettingsGoogle: Sync display settings
+SystemUI: Add a badge style for the HD calling indicator
+SystemUI: Apply album art clock colors on the main thread
+SystemUI: Claim sideways card drags before the shade switch
+SystemUI: DynamicIsland: Follow window blur while a card is open
+SystemUI: DynamicIsland: Make the height scale work below 100%
+SystemUI: Hold the glass press until the tap timeout
+SystemUI: Match stacked mobile icon spacing to legacy icons
+SystemUI: Recompute glass clip before each frame
+SystemUI: Show a slot-aware HD calling badge on the stacked mobile icon
+SystemUI: Show status bar icons for groups with a silent summary
+SystemUI: Size the keyguard clock from what the lockscreen will show
+SystemUI: Survive tile components that no longer resolve
+SystemUI: don't crash when the transition leash is released before cleanup
+WallpaperDepthUtils: Keep the depth subject on gallery wallpaper changes
+camera: add media.offline service for the Nothing Camera
+camera: harden media.offline service
+codec2: client: Reject component interfaces without an IConfigurable
+core: trickystore: Align attested OS version and patch with the spoofed build
+core: trickystore: Attest a current KeyMint version for generated leaves
+core: trickystore: Cap attested version below the module-hash gate
+core: trickystore: Implement the keystore2 certificate post-processor
+core: trickystore: Restore hardware generateKey for LEAF_HACK attestation
+keystore2: Add keybox certificate post-processor fallback
+keystore2: Keep the KeyMint error when software attestation is declined
+lineage-sdk: Don't crash readers on skewed parcels
+renderengine: copy blur input for layers with blur regions
+sepolicy: Allow the trickystore keystore cert post-processor
+services: Handle single duration vibration patterns
+services: Remove overlays whose files are gone
+wm: Fix menu only opening once on legacy apps
