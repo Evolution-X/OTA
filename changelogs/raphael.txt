@@ -7,63 +7,62 @@ Notes:
 
 Device changes:
 ==============================
-Add missing camera blobs
-Convert brightness setting configs to float
-Declare goodix manifest entry
-drm: msm: dsi-staging: Keep user HBM across fingerprint unlock
-overlay: Show turbo charging on Xiaomi PD chargers
-power: supply: qpnp-smb5: Also disable the charge pump on charging_enabled=0
-sepolicy: Let system_server read USB power supply nodes
-sepolicy: Restore sysfs_leds access for XiaomiParts
+BACKPORT: ptrace: Move setting/clearing ptrace_message into ptrace_stop
+Drop stale wifidisplaysession_aidl-V1-ndk
+drivers: kernelsu: Prefer the KernelSU-Next manager over other forks'
+fs: Import NoMount v2.3.1
+qdcm: Rework calibration profiles
 
 Notable ROM changes:
 ==============================
-Add missing STORAGE_INTERNAL permission for BackupRestoreConfirmation
-AxSpoofManager: Don't auto-target new installs by default
-DeviceSettingServiceConnection: catch SecurityException from binder call
-DuckRkp: Respect refusals and backoff, report request health
-Dynamic island: Let the island be made wider
-Dynamic island: Morph Penguin island cards out of the capsule
-Evolver: Add a fluid motion switch for the Penguin island
-Evolver: DynamicIsland: Explain the side margin and popup background
-Evolver: LockScreen: Add Create My Widget entry
-Evolver: Show Duck RKP refusals, retry delay and health
-Evolver: StatusBar: Add an HD calling indicator style picker
-Evolver: TrickyStore: Default auto-add new apps to off
-Fix crash when moving floating app to split screen
-LineageParts: Keep lineage-sdk parcelables intact under R8
-QS: Draw MyUI tile icons like the other panels
-Revert "SystemUI: Prevent UDFPS screen flash during sleep transition"
-Settings: Allow injecting display tiles above refresh rate controls
-Settings: Keep LineagePreferenceLib PartInfo intact under R8
-SettingsGoogle: Sync display settings
-SystemUI: Add a badge style for the HD calling indicator
-SystemUI: Apply album art clock colors on the main thread
-SystemUI: Claim sideways card drags before the shade switch
-SystemUI: DynamicIsland: Follow window blur while a card is open
-SystemUI: DynamicIsland: Make the height scale work below 100%
-SystemUI: Hold the glass press until the tap timeout
-SystemUI: Match stacked mobile icon spacing to legacy icons
-SystemUI: Recompute glass clip before each frame
-SystemUI: Show a slot-aware HD calling badge on the stacked mobile icon
-SystemUI: Show status bar icons for groups with a silent summary
-SystemUI: Size the keyguard clock from what the lockscreen will show
-SystemUI: Survive tile components that no longer resolve
-SystemUI: don't crash when the transition leash is released before cleanup
-WallpaperDepthUtils: Keep the depth subject on gallery wallpaper changes
-camera: add media.offline service for the Nothing Camera
-camera: harden media.offline service
-codec2: client: Reject component interfaces without an IConfigurable
-core: trickystore: Align attested OS version and patch with the spoofed build
-core: trickystore: Attest a current KeyMint version for generated leaves
-core: trickystore: Cap attested version below the module-hash gate
-core: trickystore: Implement the keystore2 certificate post-processor
-core: trickystore: Restore hardware generateKey for LEAF_HACK attestation
-keystore2: Add keybox certificate post-processor fallback
-keystore2: Keep the KeyMint error when software attestation is declined
-lineage-sdk: Don't crash readers on skewed parcels
-renderengine: copy blur input for layers with blur regions
-sepolicy: Allow the trickystore keystore cert post-processor
-services: Handle single duration vibration patterns
-services: Remove overlays whose files are gone
-wm: Fix menu only opening once on legacy apps
+Add prop to make TrickyStore and PIF optional
+AppDataBackup: Move to system_ext
+AudioFlinger: Keep session effects aligned with spatializer buffers
+Evolver: Add 9 more screen off animations
+Evolver: PlayIntegrityFix: Use the framework's profile order
+PixelDeviceRepository: Don't lose devices from the Canary and Beta lists
+PixelDeviceRepository: Fall back to Beta when Canary has no live print
+PixelDeviceRepository: Order Pixel profiles by attestation chain and freshness
+PixelDeviceRepository: Probe unlinked QPR beta pages
+PixelDeviceRepository: Read beta OTA metadata from anywhere in the zip
+Settings: Bind input setting observer to the main looper
+Settings: Blur: Add tint and edge highlight controls
+Settings: Hide unsupported 5 GHz hotspot speed option
+SettingsProvider: Persist the default for Circle to Search
+SurfaceFlinger: Allow disabling idle timer at runtime
+Surfaceflinger: Disable background blur when protected content is visible
+SurfaceFlinger: Drive refresh rate overlay from a kernel node
+SystemUI: Allow exporting a heap dump via dumpsys
+SystemUI: Allow shade on unmirrored displays when mirroring is on
+SystemUI: COS: Fix undersized single SIM mobile icons
+SystemUI: Center volume dialog vertically and prevent landscape clipping
+SystemUI: Don't spike shade expansion when collapsing from QS
+SystemUI: Expose heap dumps to DUMP holders via a provider
+SystemUI: Fix stuck notification depth blur after unlock
+SystemUI: Lock keyguard blur radius to scale ratio
+SystemUI: Match per-app volume button style and tint with settings button
+SystemUI: Reduce redundant applyBlur calls
+SystemUI: Release previous album art after the crossfade
+SystemUI: Retry flashlight discovery after boot
+SystemUI: Show invocation effect for any power long press action
+SystemUI: Skip redundant blur updates
+SystemUI: qs: Don't morph a fading brightness slider into the panel
+SystemUI: quickactions: Show live charging power in the island
+SystemUI: volume: Keep styled panel sliders in place on overscroll
+audio: Fix downmix type readback in the HIDL effect wrapper
+core: AxBlurCustomization: Don't crash on contexts without an app
+core: Cache Looper thread interrupt compat change
+core: Dispatch customization updates on view looper from dialog blur
+core: Introduce blur tint and rim customization
+core: trickystore: Report legacy Keymaster attestation version without a KeyMint HAL
+custom_rom_hide: Don't hide hidden packages from themselves
+custom_rom_hide: Update package filter list
+extras: ax_blur: Apply global blur tint and rim in BlurEngine
+hwui: Limit blur sigma
+keystore2: Avoid RKP post-processing timing side-channel
+keystore2: Serve broken-TEE software-fallback keys in software
+sepolicy: Add an attribute for core domains that read pstore
+sepolicy: Label SurfaceFlinger idle timer prop
+sepolicy: Label refresh rate overlay node prop
+trickystore: Detect legacy Keymaster HIDL version for attestation
+wm: Apply display properties skipped during a transition
