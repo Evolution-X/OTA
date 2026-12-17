@@ -11,70 +11,32 @@ Notes:
 
 Device changes:
 ==============================
-Apply displayconfig fixups to both display ID variants
-Apply qcom-battery sysfs permissions on boot_co
-Enable dynamic color aspects feature to QTI hw decoders
-Keep stock unrestricted HBM timing
-Patch batterysecret and route libalLDC through the SNPE cxxabi shim
-Set a uclamp.min floor for surfaceflinger
-Tune displayconfig HDR threshold and low-lux brightening floor
-Update netmgrd and libqcodec2_core fixed-up pins
-drivers: kernelsu: Bump version fallback to dev 233dc619
-drivers: kernelsu: Prefer the KernelSU-Next manager over other forks'
-kernel: Add UID policy snapshots and change notifications
-kernel: allowlist: Format tabs to spaces
-light: Only record the sent DBV when SSC accepts it
-light: Use factory calibration, stock 19x19 aperture, and 20 ms DBV alignment
-sepolicy: Allow sensor-notifier to read persist sensor calibration
-vibrator: Restore light TEXTURE_TICK waveform (effect_21)
+ANDROID: gki_defconfig: Enable tmpfs POSIX ACLs and xattrs
+Define the ADPF SCHED_QOS task profiles
+Make the surfaceflinger uclamp.min floor overridable
+fs: Import NoMount v2.3.1
+light: Throttle display sysfs wake-ups
+parts: Update the Charge Boost summary
+post_boot: Keep the RT uclamp floor and close the input boost gap
+power: supply: qti_battery_charger: Lift thermald limits with charge boost
+powerhint: Cap clocks in battery saver
+powerhint: Import WALT touch and launch tuning from sm8550
+sensor-notifier: Only toggle the NonUI sensor on change
+sensor-notifier: Throttle sysfs wake-ups
+wlan: Quiet INFO kmsg spam
 
 Notable ROM changes:
 ==============================
-AudioFlinger: Keep session effects aligned with spatializer buffers
-Evolver: Add 9 more screen off animations
-Evolver: PlayIntegrityFix: Use the framework's profile order
-PixelDeviceRepository: Don't lose devices from the Canary and Beta lists
-PixelDeviceRepository: Fall back to Beta when Canary has no live print
-PixelDeviceRepository: Order Pixel profiles by attestation chain and freshness
-PixelDeviceRepository: Probe unlinked QPR beta pages
-PixelDeviceRepository: Read beta OTA metadata from anywhere in the zip
-Settings: Bind input setting observer to the main looper
-Settings: Blur: Add tint and edge highlight controls
-Settings: Hide unsupported 5 GHz hotspot speed option
-SettingsProvider: Persist the default for Circle to Search
-SurfaceFlinger: Allow disabling idle timer at runtime
-Surfaceflinger: Disable background blur when protected content is visible
-SurfaceFlinger: Drive refresh rate overlay from a kernel node
-SystemUI: Allow exporting a heap dump via dumpsys
-SystemUI: Allow shade on unmirrored displays when mirroring is on
-SystemUI: Center volume dialog vertically and prevent landscape clipping
-SystemUI: Don't spike shade expansion when collapsing from QS
-SystemUI: Expose heap dumps to DUMP holders via a provider
-SystemUI: Fix stuck notification depth blur after unlock
-SystemUI: Lock keyguard blur radius to scale ratio
-SystemUI: Match per-app volume button style and tint with settings button
-SystemUI: Reduce redundant applyBlur calls
-SystemUI: Release previous album art after the crossfade
-SystemUI: Retry flashlight discovery after boot
-SystemUI: Show invocation effect for any power long press action
-SystemUI: Skip redundant blur updates
-SystemUI: qs: Don't morph a fading brightness slider into the panel
-SystemUI: quickactions: Show live charging power in the island
-SystemUI: volume: Keep styled panel sliders in place on overscroll
-audio: Fix downmix type readback in the HIDL effect wrapper
-core: AxBlurCustomization: Don't crash on contexts without an app
-core: Cache Looper thread interrupt compat change
-core: Dispatch customization updates on view looper from dialog blur
-core: Introduce blur tint and rim customization
-core: trickystore: Report legacy Keymaster attestation version without a KeyMint HAL
-custom_rom_hide: Don't hide hidden packages from themselves
-custom_rom_hide: Update package filter list
-extras: ax_blur: Apply global blur tint and rim in BlurEngine
-hwui: Limit blur sigma
-keystore2: Avoid RKP post-processing timing side-channel
-keystore2: Serve broken-TEE software-fallback keys in software
-sepolicy: Add an attribute for core domains that read pstore
-sepolicy: Label SurfaceFlinger idle timer prop
-sepolicy: Label refresh rate overlay node prop
-trickystore: Detect legacy Keymaster HIDL version for attestation
-wm: Apply display properties skipped during a transition
+AppDataBackup: Move to system_ext
+AxSpoofManager: Keep ro.board.first_api_level at 32 for DroidGuard
+AxSpoofManager: Stage the rest of the PIF build identity
+Codec2: Back off failed buffer producer transactions
+Evolver: PlayIntegrityFix: Account for Google Pay build spoofing
+Evolver: PlayIntegrityFix: Show Play Store fingerprint spoof as on by default
+PlayIntegritySpoofService: Spoof Play Store fingerprint by default
+SystemUI: Add status bar burn-in protection
+SystemUI: COS: Fix undersized single SIM mobile icons
+SystemUI: Keep QS tile gradient rounded during launch
+SystemUI: dt2s: Stop monitoring while the screen is off or the gesture is off
+custom_rom_hide: Serve the full build identity to DroidGuard
+spoof: Add prop to make TrickyStore and PIF optional
