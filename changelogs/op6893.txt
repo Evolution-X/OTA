@@ -1,0 +1,24 @@
+This is Android 17 with December 2026 security patches
+
+Notes:
+==============================
+- LineageOS-based source. Signed build.
+- Clean flash mandatory when your build is from Evolution X 8 or lower
+
+Known Bugs:
+==============================
+
+Device changes:
+==============================
+- Update to Evolution X 12.5 | Sourcedate: 2026-12-17 17:43:19
+- Added brightness boost for hdr content
+- Adjusted ambient brightness behaviour
+- Adjusted brightness slider behaviour
+- Migrated health, audio, wifi & usb stack to aidl
+- Added support for booting with a spoofed bootloader state
+
+Notable ROM changes
+==============================
+Notable rom changes are automatically generated and can be found in the repository below for Android 16 (14, 15, 17 will follow)
+
+https://github.com/Evolution-X/changelog/tree/cnb/changelogs
