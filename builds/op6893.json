@@ -1,0 +1,24 @@
+{
+  "response": [
+    {
+      "maintainer": "Liwhy",
+      "currently_maintained": true,
+      "oem": "OnePlus",
+      "device": "Nord 2 5G / X7 Max 5G",
+      "filename": "EvolutionX-17.0-20261223-op6893-12.5-Official.zip",
+      "download": "https://cdn.evolution-x.org/op6893/17/EvolutionX-17.0-20261223-op6893-12.5-Official.zip/download",
+      "timestamp": 1798003073,
+      "md5": "ae72a2fb25e3ba566d27d5c6e8961b25",
+      "sha256": "5f4ef3862f7f9790ef90799a6f514c9f4c07ab29dd0a5f775519e8f868807f54",
+      "size": 4017122403,
+      "version": "12.5",
+      "buildtype": "userdebug",
+      "forum": "https://xdaforums.com/t/rom-op6893-evolutionx-official-for-oneplus-nord-2-and-realme-x7-max-5g.4796652/",
+      "firmware": "",
+      "paypal": "https://paypal.me/liwhy",
+      "github": "liwhy1",
+      "initial_installation_images": [],
+      "extra_images": []
+    }
+  ]
+}
