@@ -1,20 +1,16 @@
-This is Android 16 with October 2026 security patches
+This is Android 16 with December 2026 security patches
 
 Notes:
 ==============================
 - LineageOS-based source. Signed build.
 - Clean flash mandatory when your build is from Evolution X 8 or lower
-- Use the following RETROFIT Recovery: https://pixeldrain.com/u/Pw2ZMkCD
 
 Known Bugs:
 ==============================
-- You tell me
 
 Device changes:
 ==============================
-- Update to Evolution X 11.12
-- Initial 4.19 kernel based release
-- This is a RETROFIT Build.
+- Update to Evolution X 11.14 | Sourcedate: 2026-12-17 17:43:29
 
 Notable ROM changes
 ==============================
