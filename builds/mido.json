@@ -1,0 +1,24 @@
+{
+  "response": [
+    {
+      "maintainer": "Nalinish Ranjan",
+      "currently_maintained": true,
+      "oem": "Xiaomi",
+      "device": "Redmi Note 4/4X",
+      "filename": "EvolutionX-17.0-20261224-mido-12.5-Official.zip",
+      "download": "https://cdn.evolution-x.org/mido/17/EvolutionX-17.0-20261224-mido-12.5-Official.zip/download",
+      "timestamp": 1798144252,
+      "md5": "ca748fe7ea4d167f01125ed5dc4cdd23",
+      "sha256": "2b37f6e8151d477da961dfa8eaf408dcf153536c04b2170458b13c271dc5c851",
+      "size": 1986440709,
+      "version": "12.5",
+      "buildtype": "user",
+      "forum": "https://xdaforums.com/t/rom-15-0_r32-mido-official-evolution-x-05-11-2025.4535383/",
+      "firmware": "https://xmfirmwareupdater.com/firmware/mido/stable/V11.0.2.0.NCFMIXM/",
+      "paypal": "http://paypal.me/HyperPower17",
+      "github": "NRanjan-17",
+      "initial_installation_images": [],
+      "extra_images": []
+    }
+  ]
+}
