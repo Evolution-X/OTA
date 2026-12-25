@@ -1,0 +1,24 @@
+{
+  "response": [
+    {
+      "maintainer": "Luffy",
+      "currently_maintained": true,
+      "oem": "Xiaomi",
+      "device": "Redmi 14C 5G / Redmi 14R 5G / POCO M7 5G",
+      "filename": "EvolutionX-17.0-20261224-flame-12.5-Official.zip",
+      "download": "https://cdn.evolution-x.org/flame/17/EvolutionX-17.0-20261224-flame-12.5-Official.zip/download",
+      "timestamp": 1798138557,
+      "md5": "fa254e27641ae27a27171327b586ca90",
+      "sha256": "f2f3e819734cdc9309d8615b328887bae3ad4b62aea7e56647acaf7a9f9e72c7",
+      "size": 2602488857,
+      "version": "12.5",
+      "buildtype": "userdebug",
+      "forum": "",
+      "firmware": "",
+      "paypal": "",
+      "github": "Luffy-os",
+      "initial_installation_images": [],
+      "extra_images": []
+    }
+  ]
+}
