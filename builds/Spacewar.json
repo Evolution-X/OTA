@@ -1,0 +1,27 @@
+{
+  "response": [
+    {
+      "maintainer": "nyxalune",
+      "currently_maintained": true,
+      "oem": "Nothing",
+      "device": "Phone (1)",
+      "filename": "EvolutionX-17.0-20261223-Spacewar-12.5-Official.zip",
+      "download": "https://cdn.evolution-x.org/Spacewar/17/EvolutionX-17.0-20261223-Spacewar-12.5-Official.zip/download",
+      "timestamp": 1798064784,
+      "md5": "1fac4bcf04790cfb28cee8c5d9975c6a",
+      "sha256": "621848a983191b491b7d80682512a88962517795b9943583e812342ec9a79a9d",
+      "size": 2881621175,
+      "version": "12.5",
+      "buildtype": "user",
+      "forum": "https://xdaforums.com/t/rom-17-official-spacewar-evolution-x-12-5.4752131/",
+      "firmware": "",
+      "paypal": "",
+      "github": "nyxalune",
+      "initial_installation_images": [
+        "boot",
+        "vendor_boot"
+      ],
+      "extra_images": []
+    }
+  ]
+}

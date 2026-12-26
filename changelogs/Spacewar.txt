@@ -1,0 +1,97 @@
+This is Android 17 with December 2026 security patches
+
+Notes:
+==============================
+- LineageOS-based source. Signed build.
+- Clean flash mandatory when your build is from Evolution X 8 or lower
+
+Known Bugs:
+==============================
+
+Device changes:
+==============================
+- Update to Evolution X 12.5 | Sourcedate: 2026-12-17 17:43:19
+
+### Kernel, Scheduler & Memory Management
+• Upstream scheduler to android14-6.1.
+• Backport thermal pressure logic to qcom cpufreq driver from msm-6.1.
+• Introduce frequency invariance engine (FIE) based on Tensor AIO.
+• Port hardware throttle detection and thermal pressure to FIE from Tensor AIO.
+• Upstream RCU to android14-5.15-lts.
+• Add patch to lazy RCU from mainline.
+• Backport timer from linux-6.7.
+• Upstream binder to android-mainline.
+• Backport some GPU rice from msm-5.10.
+• Upstream EEVDF to mainline.
+• Upstream EEVDF to linux tip/master.
+• Migrate sampling work of memlat to dedicated kthread.
+• Port tapered DVFS headroom from gs201.
+• Partially upstream Incremental fs to android-mainline.
+• Backport zsmalloc from mainline.
+• Backport zram from mainline.
+• Partially upstream rtc-pm8xxx to msm-5.15 and mainline.
+• Import various madvise fixes from mainline.
+• Improve exFAT performance and bring-in several upstream fixes to the driver.
+• Upstream smcinvoke to msm-5.15.
+• Add support for BBR v3 TCP congestion control.
+• Add support for ZSTD compression algorithm v1.5.8 by Facebook.
+• Apply optimizations from Samsung to ZSTD.
+• Mitigate msm-5.4's memory management issues.
+• Update DTC to upstream version v1.8.1-15-g66e1201.
+• Recalculate the energy model manually using CoreMark.
+• Add Capacity Aware Superset Scheduler.
+• Upstream uid_sys_stats to android-mainline.
+• Optimize F2FS's garbage collector.
+• Optimize memory and string utility functions.
+• Improve graphics rendering performance.
+• Switch to SBalance instead of msm_irqbalance.
+• Backport Binder from msm-5.15.
+• Set the default I/O scheduler to SSG.
+• Add HPB driver for SK Hynix UFS variants (8/256 GB).
+• Upstream UFS to msm-5.10.
+• Rework GPU target frequency calculation for high refresh rates to reduce overly aggresive frequency requests in some games.
+• Introduce Simple Low Memory Killer.
+• Introduce __cma_alloc API to avoid prolonged stalls resulting from blocking pages.
+• Increase priority of glink worker thread.
+• Merge CLO tag LA.UM.9.14.1.r1-21200-QCM6490.QISI15.0
+• qcacmn: wifi-3.0: Add support for retrieving the peer ID.
+• implement stealth_net filtering engine
+• qcacld-3.0: impliment ghost mode and Reworked packet injection (simplified WMI implementation)
+• Added unicast packet injection
+
+### Graphics, Display & Camera
+- Update Adreno graphics stack to `v530.57` and rework GPU target frequency calculation for high refresh rates; backport GPU rice from `msm-5.10`
+- Improve graphics rendering performance; configure EGL multifile cache and reduce blobcache limit to 32 MB
+- Enable `config_avoidGfxAccel`, add missing layer buffer slots cache-clear property, set 120 Hz frame rate multiple threshold, and set `debug.sf.enable_hwc_vds=0`
+- Sync display properties with CodeLinaro, set `debug.sf.defer_refrash_rate_when_off=1`, force 170M as sRGB in SurfaceFlinger, enable pre-rendering, and enable AOSP SurfaceFlinger
+- Update overlays: enable HWC `setColorTransform`, disable `ScreenRotation` by default, enable `FadingMarquee`, disable color inversion preference, remove `config_screenBrightnessDoze`, compact cached app heaps, and allow more cached background apps
+- Drop `libhdrdynamic(ootf).so`, silence spammy logging, and fix screen record lag
+- Camera updates: disable QTI perf lock in camera HAL, fix camera interface on ViLTE calls, expose aux cameras to multiple apps, set `TARGET_CAMERA_PACKAGE_NAME`, include NOS camera, and move camera override/package name handling to `select()`
+
+### Rootdir, Powerhint & Storage
+- Import `aospa-lisa` performance tuning, `oriole` userdata tuning, `lahaina` run command file, `yupik` post-boot script, and maintained `thermal-engine` config
+- Tune `rootdir` scheduling & `cpuset`: `hwcomposer` foreground `uclamp`, `gralloc` foreground `cpuset/uclamp`, `foreground_window` initial value, `little` cluster for background/`audio-app`, avoid migrating foreground tasks to X1, restrict restricted tasks from big cores, move background `cpuset` to CPU0-1, and drop `schedutil` ratelimit pinning
+- Set default I/O scheduler to SSG; switch to SBalance instead of `msm_irqbalance` (and import `lahaina` `msm_irqbalance.conf` after reverting `msm_drm`/`kgsl_3d0` IRQ balance skips)
+- Clean up and fine-tune `powerhint` for `yupik`, raise CPU/GPU freqs for expensive paths, and revert NOS 3.2 `init.qcom.post_boot.sh`
+- Lower swappiness to 60, disable multiple `kswapd` threads, reset readahead to 128, set UFS auto hibernate timer to 1 ms, and mark `frozen` cgroup killable
+- Storage & filesystems: conditionally switch dynamic partitions to EROFS, optimize F2FS GC, improve exFAT performance, partially upstream Incremental fs, enable FUSE Passthrough, allow all USB-OTG filesystems, disable sparse for `ext/f2fs` images, fix `BOARD_FLASH_BLOCK_SIZE`, and set `data=journal,commit=1` for `/metadata`
+- Init & props: pin audio service to `audio-app`, early audio RPC daemon start, predicted load boosting for `yupik`, LEDs permissions, remove package cache on early boot, opt-out battery monitoring in recovery, disable QCOM system daemon, disable async MTE on `system_server`, fix `QTI PowerHAL` lock failure, remove duplicate prop assignment, and clean `s/packages\/nt-fwk//` & typos
+
+### Telephony, Connectivity & Audio
+- Removed Dolby Audio Effects and brought back DIRAC from stock
+- Enable VoLTE/VoWiFi/ViLTE for 404/405 MCC and all 460 MCC; checkout `CarrierConfig` overlays to `LA.QSSI.15.0.r1-145...`; enable VoNR calls and fix IMS/telephony toggles
+- Update default preferred network mode, set 5G bandwidth threshold to 0, set max network scan search time to 254, enable 5G SA/NSA, add new auto network selection UI, and add `android.hardware.radio.ims` to VINTF
+- Enable automatic channel selection, IEEE 802.11ax, 6 GHz Wi-Fi overlay, concurrent STA (`gEnableConcurrentSTA=wlan1`), and Adaptive Connectivity preference
+- Disable Wi-Fi `FW TWT`, `NL80211_REG_CHANGED`, and `CNSS diag`; enable QCRIL radio power saving
+- Fix BLE (BT 5.x) device connections (smartwatches, etc.), move Bluetooth `/dev` permissions to `ueventd`, and disable Bluetooth `powerstats`
+
+### ART, Runtime & SEPolicy
+- Drop 32-bit Zygote, lower `zygote` critical window, reduce `mlock()` limit to 64 KB, enable ART optimizations, remove `checkpoint_gc`, disable ART/`dex2oat` debugging, disable `pinner` service, disable continuous transaction tracing across all build types, add `libqti-perfd-client.so` to `public.libraries.txt`, add QTI diag blobs, and build `qti health AIDL` for recovery
+- Restrict `/proc/net/unix` access, set USB controller, switch `vendor_sysfs_usb_c` to `sysfs_typec`, and disable serial console & native stats collection
+- Update `sepolicy` & permissions: palm sensor, display features, KGSL sysfs, `read_ahead_kb`, Wi-Fi tombstone, `wifi hal` module insert, `system_server` `setsched` on `priv_app`, `hal_wifi_default` tombstone search, `gfx` & `ro.product.marketname` labels, hardware denial fix, `qti_init_shell` page cluster & `sysfs_mem_sleep`, `vendor init` cgroups, `powerhal` `IStates`/`IThermal`, `mediaprovider` radio service, `palm_sensor` label, `system_suspend` `sysfs_wakeup`, Google Battery HAL denial suppression, `secure_element`, system app battery status read, Incremental fs, `mediaswcodec`, and `vendor_camera_sensor_prop`
+
+Notable ROM changes
+==============================
+Notable rom changes are automatically generated and can be found in the repository below for Android 16 (14, 15, 17 will follow)
+
+https://github.com/Evolution-X/changelog/tree/cnb/changelogs
