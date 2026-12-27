@@ -1,4 +1,4 @@
-This is Evolution X 12.5, Android 17 QPR0 with December 2026 security patches
+This is Evolution X 12.6, Android 17 QPR2 with December 2026 security patches
 
 Notes:
 ==============================
@@ -7,36 +7,67 @@ Notes:
 - You may keep the new stock evo recovery or flash https://github.com/nekoshirro/android_device_xiaomi_marble-orangefox/releases/download/fox16-20261205-0023-34af2f9/OrangeFox-R12.0_A16-5.10-6.6-Beta-marble.zip after the ROM.
 - Always dirty flash at your own risk. If your device bootloops, revert to an older build that boots.
 - Includes POCO camera and Dolby Atmos and Dolby Vision.
-- Credits to Arian16k, GR, Chaitanya, Adrianyyyy.
+- Credits to Arian16k, GR, Chaitanya, Adrianyyyy, tgiraud2007, White_Rose_01R, acerhizm, Ahmet033.
 
 Device changes:
 ==============================
-ANDROID: gki_defconfig: Enable tmpfs POSIX ACLs and xattrs
-Define the ADPF SCHED_QOS task profiles
-Make the surfaceflinger uclamp.min floor overridable
-fs: Import NoMount v2.3.1
-light: Throttle display sysfs wake-ups
-parts: Update the Charge Boost summary
-post_boot: Keep the RT uclamp floor and close the input boost gap
-power: supply: qti_battery_charger: Lift thermald limits with charge boost
-powerhint: Cap clocks in battery saver
-powerhint: Import WALT touch and launch tuning from sm8550
-sensor-notifier: Only toggle the NonUI sensor on change
-sensor-notifier: Throttle sysfs wake-ups
-wlan: Quiet INFO kmsg spam
+Allow aux cameras per app on allowlist devices
+audio-kernel: lpass-cdc: Count TX decoders only when their bit changes
+bt-kernel: btpower: Fit BT_CMD_GETVAL_POWER_SRCS into the HAL buffer
+Camera: Allow the HAL to boost camera-daemon CPU shares
+Disable TCP slow start after idle
+Display: Enable atomic DRM brightness
+Dolby: Apply saved settings when switching profiles
+Dolby: Fix built-in preset detection in 15-band mode
+Dolby: Fix the spatializer's DMS calls
+Dolby: Improve some designs and animations
+Dolby: Reset app profile monitor state on stop
+Dolby: Use the Expressive menus of QPR2
+Dolby: vision: Link the decoders to the v33 foundation library
+Drop gamebar
+Enable 48 kHz and Dual Channel SBC encoding
+Enable WLAN PCSS SSR recovery
+fs: nomount: Update to v2.4.0
+gralloc: Report YV12 planes as Y, Cb, Cr in getFormatLayout
+Hide aux and virtual cameras from third-party apps
+Keep the spatializer off by default
+kernel: Merge android15-6.6-lts (6.6.166)
+kernel: Update KernelSU-Next to dev 5fcb1bab
+Lower Night Display minimum color temperature to 1000K
+parts: Add a Charging page
+parts: Match the QPR2 Expressive UI of Evolver
+parts: Pick thermal profiles from a sheet and add search
+power: Stop holding touch boosts past the touch
+sched/walt: Fix lost wakeup and pending stall in try_drain_rqs
+sched: walt: Respect uclamp capacity fitness on RT wakeup, sync, and pull
+sensor-notifier: Add UDALS CWB extension
+Update Adreno blobs to PDX268 ELBE2-1.1.0-REL-260915-1703
+video-driver: Send HFI_LEVEL_NONE when the client sets no level
+wlan: dp: Recover from lost REO command statuses
 
 Notable ROM changes:
 ==============================
-AppDataBackup: Move to system_ext
-AxSpoofManager: Keep ro.board.first_api_level at 32 for DroidGuard
-AxSpoofManager: Stage the rest of the PIF build identity
-Codec2: Back off failed buffer producer transactions
-Evolver: PlayIntegrityFix: Account for Google Pay build spoofing
-Evolver: PlayIntegrityFix: Show Play Store fingerprint spoof as on by default
-PlayIntegritySpoofService: Spoof Play Store fingerprint by default
-SystemUI: Add status bar burn-in protection
-SystemUI: COS: Fix undersized single SIM mobile icons
-SystemUI: Keep QS tile gradient rounded during launch
-SystemUI: dt2s: Stop monitoring while the screen is off or the gesture is off
-custom_rom_hide: Serve the full build identity to DroidGuard
-spoof: Add prop to make TrickyStore and PIF optional
+Rebase to Android 17 QPR2
+audiopolicy: Record videos with a connected USB microphone
+AudioService: Persist per-app volume and mute states
+Camera: Keep 60fps preview in high speed sessions
+Evolver: About: Add donors
+Evolver: Add a switch for the USB mode picker
+Evolver: Use the Material 3 and SettingsLib features of QPR2
+Launcher3: Do not wrap non-adaptive icon pack icons during animations
+LauncherApps: Fix Hide App and Sandbox app hiding
+Settings: Add the stock App Lock page to Apps
+Settings: Show the ringtone of SIM 2 with sound vibrations
+Switch to the new Sandbox package
+SystemUI: Add Motorola, NothingOS and Plasma volume panel styles
+SystemUI: Add the Remix panel style ported from ResurrectedRemix
+SystemUI: Add the Remix tile editor and the Origin look
+SystemUI: Enable dual shade
+SystemUI: Fix a crash of the QS grid when leaving landscape
+SystemUI: Fix the HD calling icon missing after some boots
+SystemUI: Keep the lock screen indications clear of low UDFPS sensors
+SystemUI: Keep the Smart Pixels grid out of screenshots
+SystemUI: Show the QS header image in every shade
+SystemUI: Show VoWiFi icon in Compose status bar WifiIcon
+SystemUI: Update the notification shade clock every minute
+vendor: gms: Update from kodiak CP4A.261205.008.B2
