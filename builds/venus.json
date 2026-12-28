@@ -1,7 +1,7 @@
 {
   "response": [
     {
-      "maintainer": "Joey Huab",
+      "maintainer": "",
       "currently_maintained": false,
       "oem": "Xiaomi",
       "device": "Mi 11",
@@ -15,8 +15,8 @@
       "buildtype": "userdebug",
       "forum": "https://xdaforums.com/t/rom-14-0_r35-venus-official-evolution-x-05-09-24.4636519/",
       "firmware": "https://xmfirmwareupdater.com/firmware/venus/stable/OS1.0.8.0.UKBMIXM/",
-      "paypal": "https://linktr.ee/joeyhuab",
-      "github": "joeyhuab",
+      "paypal": "",
+      "github": "",
       "initial_installation_images": [
         "boot",
         "dtbo",

@@ -1,7 +1,7 @@
 {
   "response": [
     {
-      "maintainer": "Joey Huab",
+      "maintainer": "",
       "currently_maintained": false,
       "oem": "Xiaomi",
       "device": "Poco F5 / Redmi Note 12 Turbo",
@@ -15,8 +15,8 @@
       "buildtype": "userdebug",
       "forum": "https://xdaforums.com/t/rom-14-0_r35-marble-official-evolution-x-05-08-24.4640655/",
       "firmware": "https://xmfirmwareupdater.com/firmware/marble/stable/OS1.0.9.0.UMRMIXM/",
-      "paypal": "https://linktr.ee/joeyhuab",
-      "github": "joeyhuab",
+      "paypal": "",
+      "github": "",
       "initial_installation_images": [
         "boot",
         "dtbo",
