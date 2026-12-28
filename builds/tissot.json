@@ -1,8 +1,8 @@
 {
   "response": [
     {
-      "maintainer": "Joey",
-      "currently_maintained": true,
+      "maintainer": "",
+      "currently_maintained": false,
       "oem": "Xiaomi",
       "device": "Mi A1",
       "filename": "EvolutionX-17.0-20261204-tissot-12.5-Official.zip",
@@ -15,8 +15,8 @@
       "buildtype": "user",
       "forum": "https://xdaforums.com/t/rom-16-qpr2-tissot-official-evolution-x-06-13-26.4666390/",
       "firmware": "https://xmfirmwareupdater.com/miui/tissot/stable/V10.0.24.0.PDHMIXM",
-      "paypal": "https://linktr.ee/joeyhuab",
-      "github": "joeyhuab",
+      "paypal": "",
+      "github": "",
       "initial_installation_images": [
         "boot"
       ],

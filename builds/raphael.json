@@ -1,8 +1,8 @@
 {
   "response": [
     {
-      "maintainer": "Joey",
-      "currently_maintained": true,
+      "maintainer": "",
+      "currently_maintained": false,
       "oem": "Xiaomi",
       "device": "Mi 9T Pro / Redmi K20 Pro",
       "filename": "EvolutionX-17.0-20261221-raphael-12.5-Official.zip",
@@ -15,8 +15,8 @@
       "buildtype": "user",
       "forum": "https://xdaforums.com/t/rom-17-raphael-official-evolution-x-07-22-26.4710167/",
       "firmware": "https://xmfirmwareupdater.com/firmware/raphael/stable/V12.5.2.0.RFKMIXM/",
-      "paypal": "https://linktr.ee/joeyhuab",
-      "github": "joeyhuab",
+      "paypal": "",
+      "github": "",
       "initial_installation_images": [
         "boot",
         "dtbo",
