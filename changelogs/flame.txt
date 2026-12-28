@@ -5,11 +5,11 @@ Notes:
 - LineageOS-based source. Signed build.
 - Clean flash mandatory when your build is from Evolution X 8 or lower
 
-Known Bugs: 
+Known Bugs:
 ==============================
-- No Bugs
+- None
 
-Device changes: 
+Device changes:
 ==============================
 - Update to Evolution X 12.5 | Sourcedate: 2026-12-17 17:43:19
 
