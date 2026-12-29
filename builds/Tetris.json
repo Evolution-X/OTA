@@ -1,0 +1,29 @@
+{
+  "response": [
+    {
+      "maintainer": "SODA",
+      "currently_maintained": true,
+      "oem": "Nothing",
+      "device": "CMF Phone 1",
+      "filename": "EvolutionX-17.0-20261228-Tetris-12.5-Official.zip",
+      "download": "https://cdn.evolution-x.org/Tetris/17/EvolutionX-17.0-20261228-Tetris-12.5-Official.zip/download",
+      "timestamp": 1798484440,
+      "md5": "c01cc7c6449e694f8a401cc038df5ab4",
+      "sha256": "f0ffe9b54dd22aa3223435ecc3d1b749847012a23cb4917704148b7929ffaa1c",
+      "size": 2937206300,
+      "version": "12.5",
+      "buildtype": "user",
+      "forum": "https://xdaforums.com/t/rom-official-16-evolution-x-11-8-for-nothing-cmf-phone-1-tetris.4792973/",
+      "firmware": "",
+      "paypal": "https://buymeacoffee.com/sodadevelopment",
+      "github": "S-O-D-A",
+      "initial_installation_images": [
+        "boot.img",
+        "vendor_boot.img",
+        "dtbo.img",
+        "super_empty.img"
+      ],
+      "extra_images": []
+    }
+  ]
+}
