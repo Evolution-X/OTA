@@ -7,26 +7,12 @@ Notes:
 
 Known Bugs:
 ==============================
-- Touch does not work in recovery, use the volume and power buttons
-- Xiaomi Camera shows its old launcher icon
 
 Device changes:
 ==============================
 - Update to Evolution X 12.5 | Sourcedate: 2026-12-17 17:43:19
-- Update blobs, fingerprint and Xiaomi Camera from HyperOS OS4.0.2.0.XOKMIXM
-- Default to native WQHD+ and add a screen resolution setting (WQHD+ / FHD+)
-- Add thermal profile tile and settings
-- Add ScreenAntiBurn, dims static app bars to reduce OLED burn-in
-- Enable status bar and ambient mode burn-in protection
-- Limit the manual brightness slider to ~600 nits like stock, enable adaptive brightness for full sunlight brightness
-- Fix apps such as Gboard detecting the phone as a tablet
-- Restore stock vibration strength
-- Enable triple mic support and stock speaker audio properties
-- Read speaker calibration from persist
-- Add Surge T1 antenna tuner support
-- Enable offline charging mode
-- Fix wrong colors and battery level in recovery
-- Fix various SELinux denials
+- Fix MIUI Camera icon
+- Remove ScreenAntiBurn app
 
 Notable ROM changes
 ==============================
