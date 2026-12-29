@@ -1,0 +1,41 @@
+This is Android 17 with December 2026 security patches
+
+Notes:
+==============================
+- LineageOS-based source. Signed build.
+- Clean flash mandatory when your build is from Evolution X 8 or lower
+
+Known Bugs:
+==============================
+You tell me with logs
+
+Device changes:
+==============================
+- Update to Evolution X 12.5 | Sourcedate: 2026-12-17 17:43:19
+• Initial Android 17 release with a reworked device tree.
+• Updated proprietary blobs and firmware to Tetris_B4.1-261028-1606.
+• Switched to an inline-built kernel and matching device modules.
+• Merged November 2026 Android security updates into the kernel.
+• Introduced Capacity Aware Superset Scheduler (CASS).
+• Fixed Wi-Fi and other suspend blockers affecting deep sleep.
+• Added device-specific ADPF profiles and revised CPU/GPU boost tuning.
+• Switched to MM daemon-managed zRAM with recompression support.
+• Reworked UDFPS illumination, dimming and screen-off scan handling.
+• Reduced fingerprint illumination settling time for screen-on scans.
+• Adjusted automatic brightness curves and transition delays.
+• Disabled MediaTek AAL, DRE30 and Silky Brightness processing.
+• Updated SurfaceFlinger to use Ganesh Vulkan composition.
+• Updated the MediaTek thermal HAL integration.
+• Switched the Dolby control app to LunarisDolby.
+• Added Tetris Parts with device monitoring and hardware controls.
+• Added charging power limits with a Quick Settings tile.
+• Added experimental charger-powered mode.
+• Added an option to restore the legacy brightness configuration.
+• Added consent controls for optional Tetris Parts features.
+• Corrected bootloader-state reporting in fastbootd.
+
+Notable ROM changes
+==============================
+Notable rom changes are automatically generated and can be found in the repository below for Android 16 (14, 15, 17 will follow)
+
+https://github.com/Evolution-X/changelog/tree/cnb/changelogs
