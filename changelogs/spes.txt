@@ -1,16 +1,17 @@
-This is Android 17 with November 2026 security patches
+This is Android 17 with December 2026 security patches
 
 Notes:
 ==============================
 - LineageOS-based source. Signed build.
-- Clean flash mandatory when your build is from Evolution X 12.2 or lower
+- Clean flash mandatory when your build is from Evolution X 9 or lower
 
 Known Bugs:
 ==============================
 
 Device changes:
 ==============================
-- Fixed AOD flickering and killing the display. [HIGH RISK ISSUE RESOLVED]
+- Update to Evolution X 12.5 | Sourcedate: 2026-12-17 17:43:19
+- A lot of bug fixes
 
 Notable ROM changes
 ==============================
